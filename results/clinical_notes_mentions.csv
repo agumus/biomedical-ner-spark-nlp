@@ -1,0 +1,1289 @@
+note,begin,end,mention
+0,118,130,Mesothelioma
+0,132,148,pleural effusion
+0,150,169,atrial fibrillation
+0,171,177,anemia
+0,179,186,ascites
+0,188,205,esophageal reflux
+0,222,244,deep venous thrombosis
+0,284,303,PRINCIPAL DIAGNOSIS
+0,305,317,Mesothelioma
+0,329,338,DIAGNOSES
+0,340,356,Pleural effusion
+0,358,377,atrial fibrillation
+0,379,385,anemia
+0,387,394,ascites
+0,396,413,esophageal reflux
+0,430,452,deep venous thrombosis
+0,780,812,right-sided chest pain radiating
+0,830,835,fever
+0,845,854,yesterday
+0,877,889,pericarditis
+0,946,968,right-sided chest pain
+0,1026,1054,right-sided pleural effusion
+0,1099,1111,Pericarditis
+0,1116,1135,Atrial fibrillation
+0,1204,1232,Mesenteric venous thrombosis
+0,1337,1360,coronary artery disease
+0,1362,1365,CVA
+0,1367,1375,diabetes
+0,1377,1380,CHF
+0,1384,1386,MI
+0,1449,1455,cancer
+0,2201,2216,lymphadenopathy
+0,2365,2373,No edema
+0,2391,2399,cyanosis
+0,2404,2414,tenderness
+0,2478,2501,No breakdown or lesions
+0,2699,2727,right-sided pleural effusion
+0,3003,3015,pericarditis
+0,3123,3138,mesenteric pain
+0,3143,3153,thrombosis
+0,3576,3586,chest pain
+0,3615,3631,pleural effusion
+0,3826,3838,mesothelioma
+0,3985,4019,epithelioid malignant mesothelioma
+0,4154,4169,lymphadenopathy
+0,4293,4310,stage III disease
+0,5201,5213,mesothelioma
+0,5215,5231,pleural effusion
+0,5233,5252,atrial fibrillation
+0,5254,5260,anemia
+0,5262,5269,ascites
+0,5271,5288,esophageal reflux
+0,5290,5312,deep venous thrombosis
+0,5364,5381,venous thrombosis
+0,5383,5389,atrial
+0,5391,5401,thrombosis
+0,5403,5414,pericardial
+0,5416,5431,lymphadenopathy
+1,344,364,basal cell carcinoma
+1,424,444,basal cell carcinoma
+1,501,521,basal cell carcinoma
+1,1696,1707,orbicularis
+1,1782,1793,orbicularis
+1,2964,2984,basal cell carcinoma
+2,68,74,Anemia
+2,98,115,Refractory anemia
+2,186,192,anemia
+2,281,290,DIAGNOSIS
+2,292,309,Refractory anemia
+2,488,496,diabetes
+2,512,550,comorbid complications of the diabetes
+2,561,575,kidney disease
+2,577,590,heart disease
+2,592,611,"stroke, vision loss"
+2,616,626,neuropathy
+2,667,673,anemia
+2,919,925,anemia
+2,1062,1068,anemia
+2,1121,1128,fatigue
+2,1130,1137,malaise
+2,1167,1177,adenopathy
+2,1198,1204,fevers
+2,1212,1218,sweats
+2,1220,1229,bone pain
+2,1231,1235,rash
+2,1237,1248,arthralgias
+2,1253,1261,myalgias
+2,1285,1293,Diabetes
+2,1354,1363,allergies
+2,1640,1665,blood or cancer disorders
+2,2052,2065,arcus senilis
+2,2283,2293,adenopathy
+2,2582,2587,edema
+2,2596,2604,cyanosis
+2,2727,2744,refractory anemia
+2,3014,3038,myelodysplastic syndrome
+2,3042,3061,bone marrow failure
+2,3156,3162,anemia
+2,3631,3648,refractory anemia
+2,4241,4258,refractory anemia
+2,4260,4266,anemia
+2,4268,4276,myalgias
+3,966,971,tumor
+3,1455,1474,controlling disease
+4,119,146,Metastatic papillary cancer
+4,148,157,left neck
+4,175,189,thyroid cancer
+4,191,210,papillary cell type
+4,393,420,Metastatic papillary cancer
+4,422,431,left neck
+4,458,485,Metastatic papillary cancer
+4,487,496,left neck
+4,638,652,thyroid cancer
+4,654,673,papillary cell type
+4,817,871,lesion in the left mid neck and the left superior neck
+4,922,928,cancer
+4,2635,2651,left medial neck
+4,3262,3289,metastatic papillary cancer
+4,3291,3304,thyroidectomy
+4,3306,3320,thyroid cancer
+4,3322,3404,"papillary cell type, dissection, neck, metastatic, paratracheal, papillary, cancer"
+6,220,244,Cervical lymphadenopathy
+6,260,269,DIAGNOSIS
+6,271,295,Cervical lymphadenopathy
+6,438,441,EBL
+6,446,448,cc
+6,450,463,COMPLICATIONS
+6,754,778,cervical lymphadenopathy
+6,881,884,FNA
+6,2157,2166,extubated
+6,2366,2381,lymphadenopathy
+6,2402,2405,fna
+6,2432,2535,"cervical, cervical lymph node, endotracheal anesthesia, lymph node, sternocleidomastoid, cervical lymph"
+7,68,93,Metastatic Ovarian Cancer
+7,166,191,metastatic ovarian cancer
+7,256,281,Metastatic ovarian cancer
+7,316,320,ABCD
+7,404,421,renal cell cancer
+7,423,436,breast cancer
+7,449,463,ovarian cancer
+7,1099,1112,thoracentesis
+7,1452,1471,shortness of breath
+7,1723,1732,pneumonia
+7,1762,1768,fevers
+7,1772,1778,chills
+7,1812,1822,chest pain
+7,1844,1854,chest pain
+7,1949,1968,shortness of breath
+7,1973,1978,cough
+7,2418,2433,left upper lobe
+7,2445,2475,defect in the right upper lobe
+7,2540,2558,pulmonary embolism
+7,2593,2610,lower extremities
+7,2641,2644,DVT
+7,2705,2723,pulmonary embolism
+7,2783,2792,pneumonia
+7,2833,2843,vancomycin
+7,3008,3022,Ovarian cancer
+7,3186,3204,metastatic disease
+7,3220,3233,breast cancer
+7,3392,3412,Renal cell carcinoma
+7,3450,3462,Hypertension
+7,3467,3483,Anxiety disorder
+7,3488,3500,Chronic pain
+7,3506,3516,neuropathy
+7,3530,3561,chemotherapy from breast cancer
+7,3642,3655,thoracentesis
+7,3772,3786,ankle fracture
+7,3808,3822,drug allergies
+7,4435,4446,lung cancer
+7,4533,4538,fever
+7,4540,4546,chills
+7,4554,4560,sweats
+7,4574,4581,fatigue
+7,4657,4666,headaches
+7,4683,4693,teeth pain
+7,4713,4726,double vision
+7,4786,4789,HPI
+7,4828,4847,shortness of breath
+7,4863,4868,cough
+7,4898,4908,hemoptysis
+7,4910,4913,CVS
+7,4943,4954,chest pains
+7,4991,4994,PND
+7,4996,5021,orthopnea lower extremity
+7,5034,5046,palpitations
+7,5048,5050,GI
+7,5055,5064,heartburn
+7,5066,5077,odynophagia
+7,5079,5088,dysphagia
+7,5090,5096,nausea
+7,5098,5106,vomiting
+7,5108,5116,diarrhea
+7,5118,5130,constipation
+7,5176,5178,GU
+7,5183,5190,dysuria
+7,5310,5324,swollen joints
+7,5337,5341,gout
+7,5346,5361,muscle weakness
+7,5473,5489,neuropathic pain
+7,5494,5502,numbness
+7,5558,5566,fatigued
+7,5852,5860,fatigued
+7,5907,5909,AT
+7,5981,5989,erythema
+7,6434,6449,muscle weakness
+7,6463,6494,swelling or other abnormalities
+7,6505,6511,rashes
+7,7543,7568,consolidative atelectasis
+7,7735,7746,pneumonitis
+7,7922,7926,ABCD
+7,7979,8004,metastatic ovarian cancer
+7,8067,8086,shortness of breath
+7,8110,8119,pneumonia
+7,8142,8144,PE
+7,8730,8733,DIC
+7,9090,9093,DNR
+7,9094,9097,DNI
+7,9267,9284,renal cell cancer
+7,9286,9299,breast cancer
+7,9301,9326,metastatic ovarian cancer
+7,9328,9347,shortness of breath
+7,9349,9366,pleural effusions
+7,9368,9374,cancer
+8,160,181,breast adenocarcinoma
+8,379,398,metastatic deposits
+8,428,470,chest wall and lower left neck lymph nodes
+8,533,543,Alprazolam
+8,1019,1039,coughing and fatigue
+8,1101,1116,lymphadenopathy
+8,1186,1210,cervical lymphadenopathy
+8,1214,1245,supraclavicular lymphadenopathy
+8,1509,1521,hepatomegaly
+8,1526,1554,tenderness on deep palpation
+8,1971,1992,breast adenocarcinoma
+8,2056,2071,lymphadenopathy
+8,2073,2087,adenocarcinoma
+9,159,178,axillary adenopathy
+9,247,266,axillary adenopathy
+9,298,317,axillary adenopathy
+9,524,527,CMF
+9,593,623,ductal carcinoma of the breast
+9,676,682,Wilmot
+9,764,767,CMF
+9,841,865,left axillary adenopathy
+10,68,86,Cholangiocarcinoma
+10,124,142,cholangiocarcinoma
+10,329,344,adenomyomatosis
+10,425,443,cholangiocarcinoma
+10,717,732,adenomyomatosis
+10,872,902,intrahepatic ductal dilatation
+10,1104,1108,ERCP
+10,1293,1311,cholangiocarcinoma
+10,1668,1680,hypertension
+10,1685,1699,hyperlipidemia
+10,1816,1831,fractured ankle
+10,1996,2010,drug allergies
+10,2040,2053,heart disease
+10,2163,2175,hypertension
+10,2384,2390,angina
+10,2419,2427,dementia
+10,2872,2879,fatigue
+10,3188,3194,fevers
+10,3196,3202,chills
+10,3210,3216,sweats
+10,3306,3312,VITALS
+10,3314,3316,BP
+10,3450,3498,strabismus of the left eye with medial deviation
+10,3598,3636,cervical or supraclavicular adenopathy
+10,3817,3834,Lower extremities
+10,3847,3852,edema
+10,4244,4253,carcinoma
+10,4349,4367,cholangiocarcinoma
+10,4730,4748,cholangiocarcinoma
+10,5066,5096,advanced gallbladder carcinoma
+10,5100,5118,cholangiocarcinoma
+10,5292,5302,malignancy
+10,5489,5525,"gallbladder, sludge, adenomyomatosis"
+10,5527,5557,intrahepatic ductal dilatation
+10,5582,5606,cholangiopancreatography
+10,5656,5674,cholangiocarcinoma
+11,119,144,nasal tip basal carcinoma
+11,234,254,Basal cell carcinoma
+11,318,338,Basal cell carcinoma
+11,410,435,nasal tip basal carcinoma
+11,578,604,nasal basal cell carcinoma
+11,1756,1776,basal cell carcinoma
+11,1901,1927,"basal cell, cell carcinoma"
+12,68,80,Colon Polyps
+12,165,177,colon polyps
+12,254,260,polyps
+12,331,350,precancerous polyps
+12,540,552,colon polyps
+12,584,590,polyps
+12,690,696,polyps
+12,767,786,precancerous polyps
+12,877,883,polyps
+12,917,929,malignancies
+12,966,977,brain tumor
+12,1054,1065,brain tumor
+12,1085,1113,metastatic brain involvement
+12,1148,1161,breast cancer
+12,1206,1217,lung cancer
+12,1295,1308,breast cancer
+12,1350,1361,lung cancer
+12,1381,1387,cancer
+12,1435,1441,asthma
+12,1951,1957,sweats
+12,1962,1981,shortness of breath
+12,1987,1992,cough
+12,2013,2019,asthma
+12,2071,2078,anxiety
+12,2159,2168,arthritis
+12,2245,2251,VITALS
+12,2253,2255,BP
+12,2490,2528,cervical or supraclavicular adenopathy
+12,2694,2715,lower extremity edema
+12,2793,2805,colon polyps
+12,2952,2974,advanced breast cancer
+12,2998,3019,precancerous adenomas
+12,3065,3083,adenomatous polyps
+12,3239,3258,precancerous polyps
+12,3260,3271,brain tumor
+12,3273,3284,lung cancer
+12,3306,3318,colon polyps
+12,3320,3326,polyps
+13,100,112,Leukocytosis
+13,114,142,acute deep venous thrombosis
+13,144,165,right lower extremity
+13,171,199,bilateral pulmonary embolism
+13,241,260,acute renal failure
+13,340,368,Acute deep venous thrombosis
+13,370,391,right lower extremity
+13,397,425,bilateral pulmonary embolism
+13,467,486,acute renal failure
+13,776,795,shortness of breath
+13,972,990,pulmonary embolism
+13,994,1008,Doppler venous
+13,1022,1037,lower extremity
+13,1071,1096,popliteal vein thrombosis
+13,1605,1628,thrombotic complication
+13,1665,1680,lower extremity
+13,1704,1713,calf pain
+13,1942,1967,hypercoagulable condition
+13,1982,1987,Advil
+13,2067,2087,sudden onset dyspnea
+13,2133,2140,syncope
+13,2156,2166,hemoptysis
+13,2182,2195,calf swelling
+13,2199,2203,pain
+13,2477,2487,adenopathy
+13,2491,2502,thyromegaly
+13,2587,2592,Obese
+13,2638,2653,calf tenderness
+13,3070,3098,left ventricular hypertrophy
+13,3175,3203,Bilateral pulmonary embolism
+13,3226,3259,emboli from right lower extremity
+13,3331,3343,Leukocytosis
+13,3395,3413,pulmonary embolism
+13,3414,3430,renal infarction
+13,3450,3477,myeloproliferative disorder
+13,3482,3501,Acute renal failure
+13,3515,3545,embolic right renal infarction
+13,3550,3557,Obesity
+13,4008,4018,thrombosis
+13,4029,4038,leukemoid
+13,4040,4058,pulmonary embolism
+13,4089,4101,leukocytosis
+13,4103,4109,venous
+13,4128,4136,embolism
+14,137,156,parathyroid adenoma
+14,289,308,parathyroid adenoma
+14,350,369,parathyroid adenoma
+14,409,428,parathyroid adenoma
+14,563,571,dementia
+14,694,707,hypercalcemic
+14,824,843,parathyroid adenoma
+14,1659,1667,platysma
+14,2227,2246,parathyroid adenoma
+14,2491,2510,parathyroid adenoma
+14,2743,2762,parathyroid adenoma
+14,2927,2946,hyperparathyroidism
+14,2966,2985,parathyroid adenoma
+14,3151,3172,saline and hemostasis
+14,3276,3284,platysma
+14,3547,3566,parathyroid adenoma
+14,3577,3596,parathyroid adenoma
+14,3744,3752,platysma
+14,3754,3761,adenoma
+15,68,102,Uterine Papillary Serous Carcinoma
+15,176,210,uterine papillary serous carcinoma
+15,419,453,uterine papillary serous carcinoma
+15,622,630,numbness
+15,644,659,upper extremity
+15,806,811,fever
+15,813,819,chills
+15,821,827,nausea
+15,829,837,vomiting
+15,839,847,headache
+15,849,859,chest pain
+15,861,880,shortness of breath
+15,882,896,abdominal pain
+15,898,910,constipation
+15,912,920,diarrhea
+15,922,928,melena
+15,930,942,hematochezia
+15,946,953,dysuria
+15,1289,1294,HEENT
+15,1299,1314,lymphadenopathy
+15,1318,1327,mucositis
+15,1329,1343,CARDIOVASCULAR
+15,1428,1436,cyanosis
+15,1450,1455,edema
+15,1457,1469,NEUROLOGICAL
+15,1844,1875,chronic gonadal vein thrombosis
+15,1940,1974,uterine papillary serous carcinoma
+15,2774,2808,uterine papillary serous carcinoma
+15,2824,2835,carboplatin
+15,2837,2884,"taxol, abdominal, uterine, papillary, carcinoma"
+16,68,81,Neuroblastoma
+16,164,177,neuroblastoma
+16,266,287,adrenal neuroblastoma
+16,439,452,neuroblastoma
+16,598,611,neuroblastoma
+16,918,931,neuroblastoma
+16,1128,1139,doxorubicin
+16,1195,1206,neutropenia
+16,1403,1409,fevers
+16,1540,1548,diarrhea
+16,1582,1588,nausea
+16,1592,1600,vomiting
+16,2454,2460,nausea
+16,2482,2496,drug allergies
+16,2957,2960,TMs
+16,3026,3045,mucosal ulcerations
+16,3049,3057,erythema
+16,3394,3400,rashes
+16,3833,3851,PROBLEMS DIAGNOSES
+16,3856,3896,Neuroblastoma of the right adrenal gland
+16,3945,3979,stage 2 left adrenal neuroblastoma
+16,4041,4060,Mucosal candidiasis
+16,4075,4086,neutropenia
+16,4099,4116,AND IMMUNIZATIONS
+16,4134,4147,Neuroblastoma
+16,4565,4584,Mucosal candidiasis
+16,4718,4729,neutropenia
+16,5040,5053,neuroblastoma
+16,5196,5207,neutropenia
+16,5531,5544,neuroblastoma
+16,5546,5567,adrenal neuroblastoma
+16,5569,5588,mucosal candidiasis
+16,5590,5601,neutropenia
+16,5603,5631,carboplatin cyclophosphamide
+16,5633,5666,"pediatric oncology, adrenal gland"
+16,5668,5681,neuroblastoma
+17,68,83,T-Cell Lymphoma
+17,121,136,T-cell lymphoma
+17,223,229,sudden
+17,331,346,T-cell lymphoma
+17,506,512,sudden
+17,600,613,tooth abscess
+17,775,781,sweats
+17,926,933,fatigue
+17,938,948,exhaustion
+17,1084,1091,fatigue
+17,1114,1124,chest pain
+17,1129,1148,shortness of breath
+17,1272,1281,headaches
+17,1363,1373,groin pain
+17,1413,1416,HIV
+17,1448,1461,mononucleosis
+17,1505,1519,anti-hepatitis
+17,2040,2048,shingles
+17,2244,2279,battling non-small cell lung cancer
+17,2290,2299,nonsmoker
+17,2315,2333,Epstein-Barr virus
+17,2390,2408,Epstein-Barr virus
+17,2473,2481,melanoma
+17,2503,2511,diabetes
+17,3241,3248,obesity
+17,3294,3302,anorexia
+17,3376,3382,sweats
+17,3384,3394,chest pain
+17,3463,3470,fatigue
+17,3482,3488,short-
+17,3494,3503,headaches
+17,3519,3538,shortness of breath
+17,3667,3673,fevers
+17,3745,3751,VITALS
+17,3753,3755,BP
+17,4286,4308,shotty lymphadenopathy
+17,4516,4542,shotty axillary adenopathy
+17,4547,4573,shotty inguinal adenopathy
+17,4607,4612,edema
+17,4895,4916,peri-septal emphysema
+17,4935,4952,disk degenerative
+17,5576,5592,palatine tonsils
+17,5725,5733,lymphoma
+17,5803,5817,Warthin tumors
+17,5833,5866,necrotic intraparotid lymph nodes
+17,6246,6263,lymphoid neoplasm
+17,6352,6366,grade lymphoma
+17,6399,6414,T-cell lymphoma
+17,6553,6568,T-cell lymphoma
+17,6795,6798,LDH
+17,7095,7101,sweats
+17,7106,7111,fever
+17,7147,7156,hepatitis
+17,7293,7296,HIV
+17,7343,7346,HIV
+17,7403,7418,T-cell lymphoma
+17,7567,7582,t-cell lymphoma
+17,7599,7612,tooth abscess
+17,7614,7648,"strep throat, submandibular region"
+17,7650,7658,lymphoma
+18,68,80,Polycythemia
+18,121,138,polycythemia vera
+18,144,167,secondary myelofibrosis
+18,169,174,JAK-2
+18,184,211,myeloproliferative disorder
+18,323,343,secondary malignancy
+18,383,392,DIAGNOSIS
+18,394,411,Polycythemia vera
+18,417,440,secondary myelofibrosis
+18,515,524,shin pain
+18,606,623,polycythemia vera
+18,629,652,secondary myelofibrosis
+18,1314,1328,severe fatigue
+18,1333,1341,diarrhea
+18,1962,1968,pallor
+18,1970,2000,icterus or cervical adenopathy
+18,2176,2188,hepatomegaly
+18,2211,2225,fingerbreadths
+18,2366,2371,edema
+18,2462,2480,bony abnormalities
+18,2505,2527,deep venous thrombosis
+18,2738,2743,JAK-2
+18,2753,2780,myeloproliferative disorder
+18,2950,2970,secondary malignancy
+18,3040,3043,LBH
+18,3151,3161,thrombosis
+18,3289,3298,shin pain
+18,3504,3531,myeloproliferative disorder
+18,3533,3556,secondary myelofibrosis
+18,3586,3613,myeloproliferative disorder
+18,3653,3670,polycythemia vera
+18,3672,3682,thrombosis
+18,3684,3697,myelofibrosis
+19,299,319,Basal cell carcinoma
+19,386,406,Basal cell carcinoma
+19,468,488,basal cell carcinoma
+19,745,765,basal cell carcinoma
+19,1339,1359,basal cell carcinoma
+19,1385,1390,tumor
+19,2123,2143,basal cell carcinoma
+19,2299,2319,basal cell carcinoma
+19,2321,2335,medial canthus
+19,2337,2363,"basal cell, cell carcinoma"
+19,2365,2387,"basal, cell, carcinoma"
+20,100,116,Rhabdomyosarcoma
+20,235,257,PREOPERATIVE DIAGNOSIS
+20,259,275,Rhabdomyosarcoma
+20,309,318,DIAGNOSIS
+20,320,336,Rhabdomyosarcoma
+20,518,534,rhabdomyosarcoma
+20,1848,1864,rhabdomyosarcoma
+20,1949,1965,rhabdomyosarcoma
+21,105,129,Essential thrombocytosis
+21,179,203,essential thrombocytosis
+21,290,314,Essential thrombocytosis
+21,419,443,essential thrombocytosis
+21,671,695,essential thrombocytosis
+21,895,899,ABCD
+21,953,973,rheumatoid arthritis
+21,1082,1088,fevers
+21,1090,1096,chills
+21,1107,1113,sweats
+21,1118,1133,lymphadenopathy
+21,1138,1144,nausea
+21,1148,1156,vomiting
+21,1401,1415,drug allergies
+21,1447,1450,HPI
+21,1518,1530,appendectomy
+21,1567,1580,adenoidectomy
+21,1607,1615,cataract
+21,1628,1631,BPH
+21,1833,1844,solid tumor
+21,1848,1872,hematologic malignancies
+21,2084,2087,ENT
+21,2092,2113,oropharyngeal lesions
+21,2125,2179,"cervical, supraclavicular, or axillary lymphadenopathy"
+21,2334,2352,hepatosplenomegaly
+21,2369,2374,edema
+21,2393,2417,Essential thrombocytosis
+21,2856,2880,essential thrombocytosis
+21,2882,2897,lymphadenopathy
+21,2904,2918,thrombocytosis
+23,68,80,Mesothelioma
+23,126,156,nodular malignant mesothelioma
+23,226,238,mesothelioma
+23,602,604,mL
+23,825,840,B-cell lymphoma
+23,969,974,Tumor
+23,1043,1073,nodular malignant mesothelioma
+23,2066,2081,lymphadenopathy
+23,2165,2187,bronchogenic carcinoma
+23,2531,2547,basilar arteries
+23,4121,4126,tumor
+23,4240,4245,tumor
+23,4593,4598,tumor
+23,4976,4996,diaphragmatic defect
+23,5088,5092,lung
+23,5986,6008,malignant mesothelioma
+23,6010,6050,"lung mass, endotracheal tube, chest tube"
+23,6098,6110,mesothelioma
+24,95,99,MGUS
+24,307,311,MGUS
+24,368,372,MGUS
+24,476,480,MGUS
+24,506,522,thrombocytopenia
+24,945,949,MGUS
+24,1037,1056,atrial fibrillation
+24,1222,1227,fever
+24,1229,1235,chills
+24,1246,1252,sweats
+24,1257,1272,lymphadenopathy
+24,1277,1283,nausea
+24,1287,1295,vomiting
+24,1489,1503,drug allergies
+24,1535,1538,HPI
+24,1635,1650,Prostate cancer
+24,1884,1899,prostate cancer
+24,2100,2103,ENT
+24,2108,2129,oropharyngeal lesions
+24,2141,2195,"cervical, supraclavicular, or axillary lymphadenopathy"
+24,2385,2390,edema
+24,2409,2413,MGUS
+24,2625,2641,thrombocytopenia
+24,2714,2729,prostate cancer
+24,2776,2791,lymphadenopathy
+25,132,149,craniopharyngioma
+25,155,171,residual disease
+25,273,282,headaches
+25,287,295,tinnitus
+25,410,427,craniopharyngioma
+25,565,578,visual acuity
+25,613,630,suprasellar tumor
+25,723,728,tumor
+25,752,769,craniopharyngioma
+25,785,801,residual disease
+25,951,960,headaches
+25,965,973,tinnitus
+25,1135,1139,EOMs
+25,1468,1476,erythema
+25,1572,1588,residual disease
+25,1612,1629,craniopharyngioma
+25,1667,1684,craniopharyngioma
+25,1690,1706,residual disease
+25,1937,1953,residual disease
+25,1995,2001,acuity
+25,2003,2027,"blurred vision, tinnitus"
+25,2029,2038,headaches
+25,2040,2056,residual disease
+25,2058,2063,tumor
+25,2076,2093,craniopharyngioma
+26,68,83,Aplastic Anemia
+26,106,121,Aplastic anemia
+26,182,197,aplastic anemia
+26,295,310,Aplastic anemia
+26,417,429,pancytopenia
+26,490,505,aplastic anemia
+26,624,643,acute kidney injury
+26,701,720,acute kidney injury
+26,1252,1266,drug allergies
+26,1298,1301,HPI
+26,1348,1360,Hypertension
+26,1374,1388,Osteoarthritis
+26,1474,1482,cataract
+26,1776,1789,breast cancer
+26,1988,1991,ENT
+26,1996,2017,oropharyngeal lesions
+26,2029,2083,"cervical, supraclavicular, or axillary lymphadenopathy"
+26,2238,2256,hepatosplenomegaly
+26,2273,2278,edema
+26,2297,2312,Aplastic anemia
+26,2339,2342,CMP
+26,2625,2629,CBCs
+26,2710,2722,pancytopenia
+26,2762,2775,kidney injury
+26,2777,2790,kidney injury
+26,2812,2827,aplastic anemia
+26,2829,2842,oropharyngeal
+26,2844,2850,anemia
+26,2866,2874,aplastic
+27,128,147,papillary carcinoma
+27,249,258,papillary
+27,275,301,miliary metastatic lesions
+27,439,458,papillary carcinoma
+27,721,773,papillary carcinoma on fine needle aspiration biopsy
+27,1240,1267,papillary thyroid carcinoma
+27,1297,1307,hoarseness
+27,1351,1372,endocrine dysfunction
+27,1432,1446,hypothyroidism
+27,1478,1492,thyroid cancer
+27,1696,1710,endocrinopathy
+27,1879,1892,IMMUNIZATIONS
+27,1946,1960,drug allergies
+27,2271,2277,cancer
+27,2318,2324,goiter
+27,2434,2463,endocrine neoplasia syndromes
+27,2981,2992,facial acne
+27,3401,3418,shotty adenopathy
+27,3876,3886,acute rash
+27,4008,4017,dysphonia
+27,4021,4043,vocal cord malfunction
+27,4159,4162,AST
+27,4574,4600,miliary metastatic disease
+27,4637,4665,metastatic thyroid carcinoma
+27,4784,4793,papillary
+27,4810,4836,miliary metastatic lesions
+27,5255,5261,cancer
+27,5424,5442,hypoparathyroidism
+27,6095,6113,pulmonary fibrosis
+27,6384,6402,hypoparathyroidism
+27,6659,6666,anxiety
+27,6942,6971,"papillary, thyroid, carcinoma"
+27,6988,7006,metastatic lesions
+27,7034,7051,needle aspiration
+27,7053,7070,thyroid carcinoma
+27,7072,7082,vocal cord
+27,7084,7103,papillary carcinoma
+27,7105,7117,thyroid mass
+27,7119,7125,cancer
+28,130,143,breast cancer
+28,308,313,tumor
+28,381,405,Metastatic breast cancer
+28,448,458,Sinus pain
+28,547,560,breast cancer
+28,733,738,tumor
+28,769,787,metastatic disease
+28,830,834,CTSU
+28,1092,1114,progressive neuropathy
+28,1203,1206,ENT
+28,1755,1765,neuropathy
+28,1770,1789,decreased sensation
+28,1866,1876,neuropathy
+28,1911,1920,headaches
+28,1932,1938,Ultram
+28,2064,2070,fevers
+28,2072,2078,chills
+28,2089,2095,sweats
+28,2101,2109,diarrhea
+28,2228,2234,VITALS
+28,2236,2238,BP
+28,2491,2529,cervical or supraclavicular adenopathy
+28,2692,2709,Lower extremities
+28,2722,2727,edema
+28,2899,2923,metastatic breast cancer
+28,3477,3501,metastatic breast cancer
+28,3503,3565,"perforated septum, nasal septum, clinical trial, breast cancer"
+28,3576,3602,"metastatic, breast, cancer"
+29,644,649,edema
+29,672,677,tumor
+29,1120,1138,individual's tumor
+29,1222,1254,overdosage of rectum and bladder
+29,1309,1314,tumor
+30,205,217,mesothelioma
+30,315,324,DIAGNOSIS
+30,326,338,Mesothelioma
+30,594,600,Cancer
+30,1425,1437,mesothelioma
+31,294,311,Hodgkin's disease
+31,421,438,Hodgkin's disease
+31,511,528,Hodgkin's disease
+31,806,808,cc
+31,1205,1223,Hodgkin's lymphoma
+31,1374,1392,Hodgkin's lymphoma
+31,1861,1869,lymphoma
+31,2358,2368,Metzenbaum
+31,4241,4255,postanesthesia
+31,4355,4369,pain tolerance
+31,4601,4618,hodgkin's disease
+32,871,883,fibroadenoma
+32,894,919,proliferative hyperplasia
+32,931,943,fibroadenoma
+32,1311,1323,fibroadenoma
+33,68,90,Lymphoblastic Leukemia
+33,140,168,acute lymphoblastic leukemia
+33,180,200,deep vein thrombosis
+33,358,386,acute lymphoblastic leukemia
+33,398,418,deep vein thrombosis
+33,441,459,inferior vena cava
+33,461,464,IVC
+33,725,753,acute lymphoblastic leukemia
+33,935,958,swelling and discomfort
+33,1374,1381,fatigue
+33,1621,1627,sweats
+33,1632,1637,cough
+33,1779,1787,Accutane
+33,1879,1886,fatigue
+33,1891,1899,lethargy
+33,1992,2007,ophthalmologist
+33,2180,2183,WBC
+33,2252,2264,appendicitis
+33,2635,2657,deep venous thrombosis
+33,2659,2662,DVT
+33,2788,2798,thrombosis
+33,2807,2817,malignancy
+33,3033,3036,WBC
+33,3326,3348,lymphoblastic leukemia
+33,3542,3570,acute lymphoblastic leukemia
+33,3647,3656,ADHESIVES
+33,3896,3909,IMMUNIZATIONS
+33,3967,3977,thrombosis
+33,4158,4180,deep venous thrombosis
+33,4182,4193,DVT) of leg
+33,4239,4247,leukemia
+33,4296,4307,bone cancer
+33,4356,4368,colon cancer
+33,4423,4431,diabetes
+33,4605,4617,Breckenridge
+33,4748,4754,emesis
+33,4789,4801,constipation
+33,4864,4868,acne
+33,4940,4959,shortness of breath
+33,4961,4971,chest pain
+33,4973,4983,hemoptysis
+33,4985,4992,dyspnea
+33,4994,5003,headaches
+33,5011,5016,pains
+33,5018,5024,rashes
+33,5083,5117,pain except for the right leg pain
+33,5419,5430,facial acne
+33,5460,5464,EOMs
+33,5559,5573,CARDIOVASCULAR
+33,5700,5705,cough
+33,6043,6087,tenderness over the right medial upper thigh
+33,7034,7062,acute lymphoblastic leukemia
+33,7067,7087,Deep vein thrombosis
+33,7281,7306,chronic left epididymitis
+33,7438,7444,trauma
+33,7580,7602,deep venous thrombosis
+33,7801,7809,accutane
+33,7820,7829,vena cava
+33,7831,7853,deep venous thrombosis
+33,7855,7872,vena caval filter
+33,7874,7902,acute lymphoblastic leukemia
+33,7932,7949,venous thrombosis
+33,7951,7973,lymphoblastic leukemia
+33,7975,7990,anticoagulation
+33,8007,8011,vena
+33,8013,8018,caval
+33,8020,8033,lymphoblastic
+33,8035,8043,leukemia
+33,8045,8055,thrombosis
+34,376,381,Tumor
+34,449,458,DIAGNOSES
+34,489,494,Tumor
+34,730,734,ABCD
+34,1108,1118,Anesthesia
+34,1442,1452,Anesthesia
+34,2585,2591,cancer
+34,3739,3748,hyperemic
+34,4338,4343,tumor
+35,115,135,basal cell carcinoma
+35,192,260,Bilateral explantation and removal of ruptured silicone gel implants
+35,325,345,Basal cell carcinoma
+35,363,383,Basal cell carcinoma
+35,400,440,Bilateral ruptured silicone gel implants
+35,495,508,Breast ptosis
+35,524,533,DIAGNOSES
+35,537,557,Basal cell carcinoma
+35,575,595,Basal cell carcinoma
+35,612,652,Bilateral ruptured silicone gel implants
+35,707,720,Breast ptosis
+35,747,767,basal cell carcinoma
+35,814,834,basal cell carcinoma
+35,1301,1321,basal cell carcinoma
+35,1373,1384,skin cancer
+35,1735,1741,ptosis
+35,1830,1836,ptosis
+35,1956,1978,deep venous thrombosis
+35,2064,2067,BAM
+35,2157,2164,Lipitor
+35,2168,2175,Effexor
+35,2237,2256,dyspnea on exertion
+35,2258,2270,palpitations
+35,2272,2282,chest pain
+35,2288,2297,phlebitis
+35,2408,2428,basal cell carcinoma
+35,2749,2761,subglandular
+35,2808,2822,CARDIOVASCULAR
+35,2902,2910,cyanosis
+35,2914,2919,edema
+35,2953,2972,actinic skin damage
+35,3000,3018,basal cell cancers
+35,3406,3412,Ptosis
+35,3731,3753,deep venous thrombosis
+35,3810,3827,allergic reaction
+35,3829,3866,"pain, scarring, hypertrophic scarring"
+35,3876,3892,cosmetic resolve
+35,3907,3913,ptosis
+35,3965,4003,numbness of the nipple-areolar complex
+35,4005,4013,hematoma
+35,4097,4108,skin cancer
+35,4378,4382,ABCD
+35,4464,4467,TED
+35,4640,4652,skin cancers
+35,5684,5696,subglandular
+35,6509,6532,saline portion deflated
+35,7160,7175,worsened ptosis
+35,7201,7212,cc implants
+35,7793,7795,cc
+35,7797,7803,Ptosis
+35,8251,8271,basal cell carcinoma
+35,8280,8293,breast ptosis
+35,8578,8621,"cheek, basal, implants, silicone, carcinoma"
+36,300,309,carcinoma
+36,447,475,Carcinoma of the left breast
+36,502,530,Carcinoma of the left breast
+36,756,765,carcinoma
+36,1394,1403,carcinoma
+37,139,155,thrombocytopenia
+37,220,236,Thrombocytopenia
+37,393,409,thrombocytopenia
+37,416,432,thrombocytopenia
+37,959,972,mononucleosis
+37,1272,1281,fever 2-3
+37,1376,1385,epistaxis
+37,1535,1541,nausea
+37,1543,1551,vomiting
+37,1553,1562,neck pain
+37,1571,1580,headaches
+37,1668,1674,Asthma
+37,1729,1733,QVAR
+37,2002,2007,fever
+37,2148,2154,nausea
+37,2156,2164,vomiting
+37,2169,2183,abdominal pain
+37,2203,2210,dysuria
+37,2214,2223,hematuria
+37,2295,2302,anxiety
+37,2306,2316,depression
+37,2354,2363,headaches
+37,2749,2754,edema
+37,2756,2762,pallor
+37,2767,2775,cyanosis
+37,2859,2900,lymphadenopathy in the neck or the axilla
+37,3255,3258,ITP
+37,3373,3376,ITP
+37,3791,3807,thrombocytopenia
+38,112,140,stage small cell lung cancer
+38,309,337,stage small cell lung cancer
+38,540,551,lung cancer
+38,993,1007,drug allergies
+38,1173,1178,fever
+38,1217,1227,chest pain
+38,1232,1251,shortness of breath
+38,1315,1321,VITALS
+38,1323,1325,BP
+38,1532,1570,cervical or supraclavicular adenopathy
+38,1709,1726,Lower extremities
+38,1739,1744,edema
+38,2073,2095,mediastinal adenopathy
+38,2145,2188,Multilevel thoracic bony metastatic disease
+38,2439,2450,lung cancer
+38,2991,3002,lung cancer
+38,3004,3015,carboplatin
+38,3087,3098,lung cancer
+38,3100,3104,lung
+38,3106,3112,cancer
+39,131,154,squamous cell carcinoma
+39,286,317,Malignant mass of the left neck
+39,344,375,Malignant mass of the left neck
+39,377,400,squamous cell carcinoma
+39,2352,2386,metastatic squamous cell carcinoma
+39,4433,4435,mL
+39,4585,4606,internal jugular vein
+39,4608,4629,external jugular vein
+39,4631,4654,squamous cell carcinoma
+39,4656,4665,neck mass
+39,4667,4698,"malignant mass, neck dissection"
+40,118,131,breast cancer
+40,378,391,breast cancer
+41,118,148,diagnosed mantle cell lymphoma
+41,354,384,diagnosed mantle cell lymphoma
+41,468,482,abdominal pain
+41,582,591,pneumonia
+41,834,842,pleurisy
+41,972,978,nausea
+41,1505,1525,mantle cell lymphoma
+41,1619,1627,lymphoma
+41,1663,1671,lymphoma
+41,1808,1823,iron deficiency
+41,2104,2113,Migraines
+41,2349,2358,emphysema
+41,2363,2375,colon cancer
+41,2398,2408,arrhythmia
+41,2413,2425,hypertension
+41,2442,2454,hypertension
+41,2719,2727,jaundice
+41,2744,2761,shotty adenopathy
+41,2972,2988,peripheral edema
+41,3124,3154,diagnosed mantle cell lymphoma
+41,3357,3373,myelosuppression
+41,3375,3384,mucositis
+41,3386,3394,diarrhea
+41,3396,3402,nausea
+41,3404,3412,alopecia
+41,3431,3447,cardiac toxicity
+41,3449,3465,bladder toxicity
+41,3467,3477,neuropathy
+41,3479,3491,constipation
+41,3639,3647,lymphoma
+41,3753,3773,tumor lysis syndrome
+41,4045,4060,Iron deficiency
+41,4215,4235,mantle cell lymphoma
+41,4455,4464,mucositis
+41,4466,4474,diarrhea
+41,4476,4482,nausea
+41,4484,4492,alopecia
+41,4494,4510,cardiac toxicity
+41,4512,4528,bladder toxicity
+41,4530,4540,neuropathy
+41,4542,4554,constipation
+41,4573,4593,mantle cell lymphoma
+41,4595,4616,"bone marrow, lymphoma"
+42,388,394,cancer
+42,569,574,tumor
+42,1392,1395,CPT
+42,1441,1446,tumor
+43,68,80,Colon Cancer
+43,118,139,stage II colon cancer
+43,163,178,M0 colon cancer
+43,203,208,tumor
+43,448,460,colon cancer
+43,764,782,abdominal cramping
+43,909,922,colon cancers
+43,970,976,polyps
+43,1168,1180,colon cancer
+43,1273,1282,yesterday
+43,1327,1338,anastomosis
+43,1408,1428,colon adenocarcinoma
+43,2061,2064,IUD
+43,2165,2171,fevers
+43,2179,2185,sweats
+43,2198,2213,lymphadenopathy
+43,2238,2257,shortness of breath
+43,2480,2564,"pulmonary, cardiac, renal, hepatic, thyroid, or central nervous system (CNS) disease"
+43,2602,2607,HIVES
+43,2617,2620,WAS
+43,2623,2628,CHILD
+43,3060,3063,IUD
+43,3145,3166,stage IV colon cancer
+43,3376,3391,pancreas cancer
+43,3441,3447,polyps
+43,3587,3602,hemochromatosis
+43,3853,3861,jaundice
+43,4074,4090,peripheral edema
+43,4462,4483,stage II colon cancer
+43,4507,4522,M0 colon cancer
+43,4679,4684,tumor
+43,5086,5093,relapse
+43,5152,5179,X-linked agammaglobulinemia
+43,5181,5184,XLA
+43,5242,5249,relapse
+43,5635,5647,colon cancer
+43,6252,6264,colon cancer
+44,109,133,carcinoma of left breast
+44,231,264,Invasive carcinoma of left breast
+44,291,324,Invasive carcinoma of left breast
+44,556,584,carcinoma of the left breast
+44,968,985,lower extremities
+44,2756,2774,invasive carcinoma
+44,2776,2800,"chest wall, neck, axilla"
+44,2861,2870,carcinoma
+45,123,146,immune thrombocytopenia
+45,234,257,immune thrombocytopenia
+45,1183,1195,osteoporosis
+45,1353,1369,thrombocytopenia
+46,135,189,non-small cell lung cancer stage IV metastatic disease
+46,433,459,non-small cell lung cancer
+46,489,493,ABCD
+46,618,657,lung cancer stage IV metastatic disease
+46,727,731,ABCD
+46,836,857,left-sided flank pain
+46,1140,1158,metastatic disease
+46,1937,1955,metastatic disease
+46,1977,1988,atelectasis
+46,2162,2260,pulmonary edema versus small infarction related to the right upper lobe pulmonary artery narrowing
+46,2549,2565,metastatic tumor
+46,2747,2771,non-small cell carcinoma
+46,2868,2872,ABCD
+46,2977,2985,anorexia
+46,2989,3007,decreased appetite
+46,3031,3053,chronic smoker's cough
+46,3080,3085,cough
+46,3118,3128,hemoptysis
+46,3232,3245,heart disease
+46,3247,3259,lung disease
+46,3261,3275,kidney disease
+46,3277,3290,liver disease
+46,3292,3301,hepatitis
+46,3319,3336,seizure disorders
+46,3431,3445,drug allergies
+46,3509,3516,aspirin
+46,3520,3529,ibuprofen
+46,4074,4081,cancers
+46,4083,4101,bleeding disorders
+46,4103,4121,clotting disorders
+46,4270,4277,fatigue
+46,4282,4310,lightheadedness or dizziness
+46,4349,4357,headache
+46,4377,4390,double vision
+46,4395,4409,loss of vision
+46,4432,4447,loss of hearing
+46,4600,4619,dyspnea on exertion
+46,4641,4660,shortness of breath
+46,4702,4712,hemoptysis
+46,4737,4740,CVS
+46,4756,4767,chest pains
+46,4769,4781,palpitations
+46,4783,4786,PND
+46,4788,4797,orthopnea
+46,4802,4835,swelling of his lower extremities
+46,4855,4866,odynophagia
+46,4868,4877,dysphagia
+46,4879,4888,heartburn
+46,4909,4923,abdominal pain
+46,4925,4943,abdominal swelling
+46,4945,4953,diarrhea
+46,5118,5125,dysuria
+46,5214,5224,bony aches
+46,5228,5233,pains
+46,5249,5253,pain
+46,5255,5263,hip pain
+46,5269,5277,rib pain
+46,5282,5294,muscle aches
+46,5333,5337,gout
+46,5348,5354,rashes
+46,5578,5584,tremor
+46,5608,5616,diabetes
+46,5668,5680,exophthalmos
+46,5682,5690,insomnia
+46,5695,5702,tremors
+46,5748,5755,anxiety
+46,5796,5829,loss of feeling in her arm or leg
+46,5870,5885,loss of balance
+46,5909,5929,loss of coordination
+46,6158,6160,AT
+46,6228,6236,erythema
+46,6417,6434,spinal tenderness
+46,6439,6453,CVA tenderness
+46,6458,6473,presacral edema
+46,6819,6827,cyanosis
+46,6842,6847,edema
+46,6899,6905,rashes
+46,6962,6991,Cranial nerves II through XII
+46,7772,7792,white matter disease
+46,7831,7838,gliosis
+46,7869,7883,venous angioma
+46,7891,7918,left posterior frontal deep
+46,7993,8009,acute infarction
+46,8028,8032,ABCD
+46,8127,8164,metastatic non-small cell lung cancer
+46,8850,8858,diarrhea
+46,8860,8866,nausea
+46,8868,8876,vomiting
+46,8878,8887,mucositis
+46,8889,8896,fatigue
+46,8898,8914,loss of appetite
+46,9391,9395,ABCD
+46,10118,10144,non-small cell lung cancer
+46,10165,10176,lung cancer
+47,68,88,Non-Hodgkin lymphoma
+47,111,144,Follicular non-Hodgkin's lymphoma
+47,215,248,follicular non-Hodgkin's lymphoma
+47,347,380,Follicular non-Hodgkin's lymphoma
+47,484,503,follicular lymphoma
+47,623,656,follicular non-Hodgkin's lymphoma
+47,758,789,retroperitoneal lymphadenopathy
+47,1016,1035,follicular lymphoma
+47,1274,1279,fever
+47,1281,1287,chills
+47,1308,1323,lymphadenopathy
+47,1328,1334,nausea
+47,1338,1346,vomiting
+47,1772,1786,drug allergies
+47,1818,1821,HPI
+47,1875,1928,chronic lymphedema of the bilateral lower extremities
+47,1984,2004,ureteral obstruction
+47,2112,2136,congestive heart failure
+47,2260,2269,vena cava
+47,2300,2310,cellulitis
+47,2492,2504,solid tumors
+47,2508,2532,hematologic malignancies
+47,2746,2749,ENT
+47,2754,2775,oropharyngeal lesions
+47,2787,2841,"cervical, supraclavicular, or axillary lymphadenopathy"
+47,2996,3014,hepatosplenomegaly
+47,3031,3036,edema
+47,3055,3088,Follicular non-Hodgkin's lymphoma
+47,3102,3105,CMP
+47,3125,3128,LDH
+47,3364,3382,hodgkin's lymphoma
+47,3403,3422,follicular lymphoma
+47,3452,3470,hodgkin's lymphoma
+47,3472,3480,lymphoma
+48,84,90,anemia
+48,120,126,anemia
+48,303,309,anemia
+48,433,439,anemia
+48,784,793,hemolysis
+48,925,928,IUD
+48,1031,1037,fevers
+48,1039,1045,chills
+48,1056,1062,sweats
+48,1067,1082,lymphadenopathy
+48,1087,1093,nausea
+48,1097,1105,vomiting
+48,1298,1301,HPI
+48,1440,1443,IUD
+48,1595,1609,stomach cancer
+48,1634,1658,hematologic malignancies
+48,1765,1768,ENT
+48,1773,1794,oropharyngeal lesions
+48,1806,1860,"cervical, supraclavicular, or axillary lymphadenopathy"
+48,2015,2033,hepatosplenomegaly
+48,2050,2055,edema
+48,2090,2096,anemia
+48,2232,2241,yesterday
+48,2786,2792,anemia
+48,2794,2805,bone marrow
+48,2807,2813,anemia
+48,2827,2842,lymphadenopathy
+48,2844,2854,deficiency
+49,306,319,breast cancer
+49,321,334,BREAST CANCER
+49,568,575,redness
+49,585,590,edema
+49,595,611,nipple discharge
+49,835,851,ductal carcinoma
+49,1135,1149,Osteoarthritis
+49,1163,1167,ASHD
+49,1362,1365,PAP
+49,1596,1605,pneumonia
+49,1683,1707,cerebrovascular accident
+49,1709,1715,stroke
+49,1721,1733,hypertension
+49,1753,1756,CHF
+49,1761,1770,emphysema
+49,1872,1884,Appendectomy
+49,2177,2191,drug allergies
+49,2348,2353,fever
+49,2355,2361,chills
+49,2614,2619,cough
+49,2621,2640,shortness of breath
+49,2642,2652,chest pain
+49,2664,2674,hemoptysis
+49,2681,2695,Cardiovascular
+49,2697,2707,Chest pain
+49,2745,2757,anginal pain
+49,2865,2885,"palpitation, syncope"
+49,2887,2915,paroxysmal nocturnal dyspnea
+49,2968,2974,nausea
+49,2976,2984,vomiting
+49,2986,3000,abdominal pain
+49,3002,3011,dysphagia
+49,3198,3249,"focal motor, sensory or other neurological symptoms"
+49,3579,3634,"adenopathy in the inguinal, axillary, or cervical areas"
+49,4150,4155,edema
+49,4157,4165,cyanosis
+49,4208,4220,skin lesions
+49,4271,4296,"swelling, bone tenderness"
+49,4300,4317,muscle tenderness
+49,4593,4596,CMP
+49,4630,4633,WNL
+49,4660,4663,WNL
+49,4685,4688,WBC
+49,4802,4830,Carcinoma of the left breast
+49,4902,4918,ductal carcinoma
+49,4981,4984,HPI
+49,5407,5410,CMP
+49,5438,5441,LFT
+49,5657,5670,breast cancer
+49,5786,5802,ductal carcinoma
+49,5826,5842,ductal carcinoma
+49,5844,5861,"breast, carcinoma"

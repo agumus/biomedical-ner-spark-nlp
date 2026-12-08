@@ -1,0 +1,13 @@
+{
+  "entity_precision": 0.8306878306878307,
+  "entity_recall": 0.8177083333333334,
+  "entity_f1": 0.8241469816272966,
+  "entity_f1_low": 0.7995550632337806,
+  "entity_f1_high": 0.8493576012850972,
+  "token_precision": 0.9130658436213992,
+  "token_recall": 0.8671226184660479,
+  "token_f1": 0.8895013781007266,
+  "mentions_annotated": 960,
+  "mentions_predicted": 945,
+  "mentions_correct": 785
+}

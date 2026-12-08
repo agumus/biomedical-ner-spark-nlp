@@ -1,0 +1,5 @@
+examples,thinking,precision,recall,F1,F1 low,F1 high,token F1,overlap F1,boundary,false alarm,missed,not in sentence,unreadable,seconds a sentence,"F1, every-place rule"
+0,off,0.715,0.727,0.721,0.693,0.748,0.818,0.85,128,145,140,5,0,0.21,0.725
+0,on,0.79,0.775,0.782,0.755,0.809,0.849,0.883,99,98,123,1,18,6.26,0.779
+10,off,0.784,0.745,0.764,0.739,0.789,0.848,0.864,99,94,157,4,0,0.24,0.768
+10,on,0.792,0.746,0.768,0.741,0.794,0.854,0.874,104,83,151,1,4,2.72,0.769

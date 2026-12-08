@@ -1,0 +1,5 @@
+examples,thinking,sentences,F1 4-bit,F1 full precision,same answer in,"seconds a sentence, 4-bit","seconds a sentence, full"
+0,off,200,0.722,0.727,188,0.22,0.39
+0,on,200,0.81,0.774,178,6.97,11.95
+10,off,200,0.781,0.759,187,0.25,0.36
+10,on,200,0.771,0.775,180,2.81,4.07

@@ -1,0 +1,31 @@
+{
+  "tokenizer_on_the_development_file": [
+    {
+      "tokenizer": "as the corpus",
+      "sentences with the corpus's tokens": "923 of 923",
+      "predicted": 805,
+      "correct": 670,
+      "annotated": 787,
+      "precision": 0.832,
+      "recall": 0.851,
+      "F1": 0.842
+    },
+    {
+      "tokenizer": "standard",
+      "sentences with the corpus's tokens": "455 of 923",
+      "predicted": 772,
+      "correct": 633,
+      "annotated": 787,
+      "precision": 0.82,
+      "recall": 0.804,
+      "F1": 0.812
+    }
+  ],
+  "tagger_on_corpus_tokens_f1": 0.8419071518193224,
+  "pipeline_on_plain_text_f1": 0.8417085427135679,
+  "notes": 50,
+  "sentences": 2415,
+  "tokens": 37128,
+  "mentions_found": 1288,
+  "tokens_without_a_glove_vector": 589
+}

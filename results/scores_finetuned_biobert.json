@@ -1,0 +1,69 @@
+{
+  "model": "dmis-lab/biobert-base-cased-v1.1",
+  "revision": "924f12e0c3db7f156a765ad53fb6b11e7afedbc8",
+  "seed_for_the_table": 7,
+  "epoch_kept": 2,
+  "development_f1": 0.8737244897959183,
+  "entity_precision": 0.8709677419354839,
+  "entity_recall": 0.871875,
+  "entity_f1": 0.8714211348256117,
+  "entity_f1_low": 0.8529862660399827,
+  "entity_f1_high": 0.8895915286094307,
+  "token_precision": 0.9025287356321839,
+  "token_recall": 0.9589643380556913,
+  "token_f1": 0.9298910468972051,
+  "mentions_annotated": 960,
+  "mentions_predicted": 961,
+  "mentions_correct": 837,
+  "i_tags_without_a_beginning": 66,
+  "conll_counting_precision": 0.8334956183057449,
+  "conll_counting_recall": 0.8916666666666667,
+  "conll_counting_f1": 0.8616004026170107,
+  "test_differences": {
+    "Spark NLP tagger (GloVe)": [
+      0.04727415319831507,
+      0.024036839153428143,
+      0.07040638908547509
+    ],
+    "Spark NLP tagger (BioBERT vectors)": [
+      0.009719007166037241,
+      -0.010262950394170254,
+      0.030455171129993568
+    ]
+  },
+  "test_differences_to_medgemma2": {
+    "0 examples, thinking off": [
+      0.15034675466032243,
+      0.12244495563040808,
+      0.1793106924763124
+    ],
+    "0 examples, thinking on": [
+      0.08908674996756749,
+      0.06427646916304706,
+      0.11589812069673056
+    ],
+    "10 examples, thinking off": [
+      0.10753224593672284,
+      0.08169499153818778,
+      0.1329813276775628
+    ],
+    "10 examples, thinking on": [
+      0.10318079147797221,
+      0.07835855952585642,
+      0.12767956934390196
+    ]
+  },
+  "five_runs_test_f1": {
+    "7": 0.8714211348256117,
+    "17": 0.8812856402280974,
+    "27": 0.8919753086419753,
+    "37": 0.8864920390344119,
+    "47": 0.8915167095115681
+  },
+  "five_runs_summary": {
+    "mean": 0.8845381664483328,
+    "standard_deviation": 0.00852150530688832,
+    "lowest": 0.8714211348256117,
+    "highest": 0.8919753086419753
+  }
+}

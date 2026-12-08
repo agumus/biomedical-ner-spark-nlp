@@ -1,0 +1,22 @@
+{
+  "entity_precision": 0.8804347826086957,
+  "entity_recall": 0.84375,
+  "entity_f1": 0.8617021276595744,
+  "entity_f1_low": 0.8426452372821513,
+  "entity_f1_high": 0.8815871969204907,
+  "token_precision": 0.9523551705468327,
+  "token_recall": 0.8593063019052272,
+  "token_f1": 0.9034411915767848,
+  "mentions_annotated": 960,
+  "mentions_predicted": 920,
+  "mentions_correct": 810,
+  "test_difference_to_glove": 0.03755514603227783,
+  "test_difference_low": 0.01858480724573216,
+  "test_difference_high": 0.05718887330560254,
+  "development_f1_glove": 0.8419071518193224,
+  "development_f1_biobert": 0.8451612903225807,
+  "development_difference": 0.003254138503258286,
+  "development_difference_low": -0.016783989995723628,
+  "development_difference_high": 0.023427277811020275,
+  "tagger_for_the_later_steps": "GloVe"
+}

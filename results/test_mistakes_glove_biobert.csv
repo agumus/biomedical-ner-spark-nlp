@@ -1,0 +1,434 @@
+sentence,kind,detail,predicted,annotated,abbreviation,tagger
+0,boundary,predicted shorter than annotated,T - cell leukaemia,sporadic T - cell leukaemia,False,GloVe
+3,boundary,predicted shorter than annotated,T - cell prolymphocytic leukaemia,sporadic T - cell prolymphocytic leukaemia,False,GloVe
+3,boundary,predicted longer than annotated,rare clonal malignancy,clonal malignancy,False,GloVe
+3,boundary,predicted shorter than annotated,T - cell leukaemia,mature T - cell leukaemia,False,GloVe
+3,missed,its text is never a mention in the training file,,T - PLL,True,GloVe
+7,missed,its text is never a mention in the training file,,T - PLL,True,GloVe
+9,missed,its text is never a mention in the training file,,B - cell non - Hodgkins lymphomas,False,GloVe
+9,missed,its text is never a mention in the training file,,B - NHL,True,GloVe
+9,missed,its text is never a mention in the training file,,B - NHL,True,GloVe
+10,missed,its text is never a mention in the training file,,sporadic T - PLL,False,GloVe
+11,missed,its text is never a mention in the training file,,T - PLL,True,GloVe
+20,boundary,predicted longer than annotated,isolated unilateral retinoblastoma,unilateral retinoblastoma,False,GloVe
+21,boundary,predicted longer than annotated,isolated unilateral retinoblastoma,unilateral retinoblastoma,False,GloVe
+23,boundary,predicted longer than annotated,isolated unilateral retinoblastoma,unilateral retinoblastoma,False,GloVe
+30,false alarm,its text is a mention elsewhere in the training file,tumors,,False,GloVe
+34,boundary,predicted longer than annotated,multifocal tumors,tumors,False,GloVe
+36,boundary,predicted shorter than annotated,deficiency of the fifth component of complement,Hereditary deficiency of the fifth component of complement,False,GloVe
+39,boundary,predicted shorter than annotated,deficiency of the fifth component of complement,hereditary deficiency of the fifth component of complement,False,GloVe
+49,boundary,predicted longer than annotated,membranous glomerulonephritis,glomerulonephritis,False,GloVe
+50,false alarm,its text is never a mention in the training file,neutrophilic leukocytosis,,False,GloVe
+75,boundary,predicted shorter than annotated,hemochromatosis,hereditary hemochromatosis,False,GloVe
+85,false alarm,its text is never a mention in the training file,degeneration of the magnocellular neurons of the hypothalamus,,False,GloVe
+91,boundary,predicted shorter than annotated,neurodegeneration,dominantly inherited neurodegeneration,False,GloVe
+108,missed,its text is a mention in the training file,,genetic defect,False,GloVe
+129,boundary,predicted shorter than annotated,myotonic dystrophy,congenital myotonic dystrophy,False,GloVe
+134,boundary,predicted shorter than annotated,DM,congenital DM,True,GloVe
+135,boundary,predicted shorter than annotated,DM,congenital DM,True,GloVe
+136,boundary,predicted shorter than annotated,DM,congenital DM,True,GloVe
+137,boundary,predicted shorter than annotated,DM,congenital DM,True,GloVe
+138,boundary,predicted shorter than annotated,DM,congenital DM,True,GloVe
+140,boundary,predicted shorter than annotated,retinal tumours,pineal and retinal tumours,False,GloVe
+141,boundary,predicted shorter than annotated,pineal tumours,retinal and the pineal tumours,False,GloVe
+146,boundary,predicted shorter than annotated,deficiency of hex,deficiency of hex A,False,GloVe
+153,missed,its text is never a mention in the training file,,hex A deficiency,False,GloVe
+155,boundary,predicted longer than annotated,SMAD4 / DPC4 tumor,tumor,False,GloVe
+159,false alarm,its text is never a mention in the training file,Smad4 - deficient,,False,GloVe
+161,missed,its text is never a mention in the training file,,gastrulation defect,False,GloVe
+201,boundary,predicted shorter than annotated,von Hippel - Lindau,von Hippel - Lindau ( VHL ) tumor,False,GloVe
+201,boundary,predicted shorter than annotated,VHL,von Hippel - Lindau ( VHL ) tumor,True,GloVe
+201,boundary,predicted shorter than annotated,tumor,von Hippel - Lindau ( VHL ) tumor,False,GloVe
+201,boundary,predicted shorter than annotated,hemangioblastomas,brain hemangioblastomas,False,GloVe
+211,boundary,predicted longer than annotated,congenital sensorineural deafness,sensorineural deafness,False,GloVe
+215,boundary,predicted shorter than annotated,atrophic benign,atrophic benign epidermolysis bullosa,False,GloVe
+216,boundary,predicted shorter than annotated,atrophic benign,atrophic benign epidermolysis bullosa,False,GloVe
+224,boundary,predicted shorter than annotated,atrophic benign,atrophic benign epidermolysis bullosa,False,GloVe
+225,boundary,predicted shorter than annotated,alopecia,patchy alopecia,False,GloVe
+225,missed,its text is never a mention in the training file,,junctional epidermolysis bullosa,False,GloVe
+225,missed,its text is never a mention in the training file,,blistering,False,GloVe
+226,missed,its text is never a mention in the training file,,Skin fragility,False,GloVe
+227,boundary,predicted shorter than annotated,atrophic benign,atrophic benign epidermolysis bullosa,False,GloVe
+241,missed,its text is never a mention in the training file,,hypohaptoglobinemic,False,GloVe
+241,missed,its text is never a mention in the training file,,hypohaptoglobinemic,False,GloVe
+245,false alarm,its text is never a mention in the training file,Hp,,False,GloVe
+252,false alarm,its text is never a mention in the training file,preleukemic T - cell proliferation,,False,GloVe
+276,boundary,predicted longer than annotated,paternal uniparental disomy,uniparental disomy,False,GloVe
+288,boundary,predicted shorter than annotated,Bannayan - Zonana,Bannayan - Zonana ( BZS ) or Ruvalcaba - Riley - Smith syndrome,False,GloVe
+288,boundary,predicted shorter than annotated,BZS,Bannayan - Zonana ( BZS ) or Ruvalcaba - Riley - Smith syndrome,True,GloVe
+288,boundary,predicted shorter than annotated,Ruvalcaba - Riley - Smith syndrome,Bannayan - Zonana ( BZS ) or Ruvalcaba - Riley - Smith syndrome,False,GloVe
+289,missed,its text is never a mention in the training file,,CD,True,GloVe
+290,missed,its text is never a mention in the training file,,CD,True,GloVe
+292,missed,its text is never a mention in the training file,,CD,True,GloVe
+292,missed,its text is never a mention in the training file,,CD,True,GloVe
+296,missed,its text is never a mention in the training file,,CD,True,GloVe
+298,missed,its text is never a mention in the training file,,CD,True,GloVe
+299,missed,its text is never a mention in the training file,,CD,True,GloVe
+300,false alarm,its text is never a mention in the training file,versus benign versus malignant,,False,GloVe
+303,missed,its text is never a mention in the training file,,CD,True,GloVe
+306,missed,its text is never a mention in the training file,,C6D,True,GloVe
+312,boundary,predicted shorter than annotated,foveal hypoplasia,isolated foveal hypoplasia,False,GloVe
+321,missed,its text is a mention in the training file,,Breast Cancer,False,GloVe
+325,boundary,predicted shorter than annotated,breast cancer,male and female breast cancer,False,GloVe
+335,boundary,predicted longer than annotated,autosomal dominant cerebellar ataxia type I,cerebellar ataxia type I,False,GloVe
+336,boundary,joins two annotated mentions,autosomal dominant cerebellar ataxias type I spinocerebellar ataxias 1,cerebellar ataxias type I | spinocerebellar ataxias 1 and 2,False,GloVe
+336,boundary,joins two annotated mentions,SCA3 / Machado - Joseph disease,SCA3 | Machado - Joseph disease,False,GloVe
+336,missed,its text is never a mention in the training file,,SCA1,True,GloVe
+336,missed,its text is never a mention in the training file,,SCA2,True,GloVe
+337,missed,its text is never a mention in the training file,,SCA1,True,GloVe
+339,missed,its text is never a mention in the training file,,SCA2,True,GloVe
+340,false alarm,its text is never a mention in the training file,antisaccades,,False,GloVe
+342,false alarm,its text is never a mention in the training file,hypometria,,False,GloVe
+342,missed,its text is a mention in the training file,,SCA3,True,GloVe
+342,missed,its text is never a mention in the training file,,gaze - evoked nystagmus,False,GloVe
+343,missed,its text is never a mention in the training file,,gaze - evoked nystagmus,False,GloVe
+343,missed,its text is never a mention in the training file,,SCA1,True,GloVe
+343,missed,its text is never a mention in the training file,,SCA2,True,GloVe
+343,missed,its text is never a mention in the training file,,SCA1,True,GloVe
+343,missed,its text is never a mention in the training file,,SCA2,True,GloVe
+343,missed,its text is a mention in the training file,,SCA3,True,GloVe
+345,false alarm,its text is never a mention in the training file,sudden deaths,,False,GloVe
+349,false alarm,its text is never a mention in the training file,cardiac rhythm disturbance,,False,GloVe
+354,missed,its text is a mention in the training file,,genetic defect,False,GloVe
+366,boundary,predicted shorter than annotated,mesangial sclerosis,diffuse mesangial sclerosis,False,GloVe
+369,boundary,predicted shorter than annotated,DMS,isolated DMS,True,GloVe
+389,missed,its text is never a mention in the training file,,iron - overload disease,False,GloVe
+406,missed,its text is a mention in the training file,,DM,True,GloVe
+409,false alarm,its text is never a mention in the training file,deficiency in the antidiuretic hormone arginine vasopressin,,False,GloVe
+421,missed,its text is never a mention in the training file,,brachycephaly,False,GloVe
+421,missed,its text is never a mention in the training file,,broad great toes,False,GloVe
+423,false alarm,its text is never a mention in the training file,FGFRs,,False,GloVe
+423,missed,its text is never a mention in the training file,,craniosynostotic condition,False,GloVe
+425,boundary,predicted longer than annotated,paternal uniparental disomy,uniparental disomy,False,GloVe
+434,boundary,predicted shorter than annotated,disorder of iron metabolism,inherited disorder of iron metabolism,False,GloVe
+434,boundary,joins two annotated mentions,progressive iron overload and premature death,iron overload | premature death,False,GloVe
+452,boundary,predicted longer than annotated,right - sided colorectal adenomas,colorectal adenomas,False,GloVe
+460,boundary,predicted shorter than annotated,pseudohermaphroditism,male pseudohermaphroditism,False,GloVe
+471,false alarm,its text is a mention elsewhere in the training file,A - T,,True,GloVe
+472,missed,its text is never a mention in the training file,,recessive disease,False,GloVe
+482,boundary,predicted shorter than annotated,M2 ) gangliosidosis,G ( M2 ) gangliosidosis,False,GloVe
+483,boundary,shifted,fatal infantile form of G,"infantile form of G ( M2 ) gangliosidosis , Type 1",False,GloVe
+483,boundary,predicted shorter than annotated,gangliosidosis,"infantile form of G ( M2 ) gangliosidosis , Type 1",False,GloVe
+484,false alarm,its text is never a mention in the training file,juvenile - onset,,False,GloVe
+485,missed,its text is never a mention in the training file,,G ( M2 ) gangliosidosis,False,GloVe
+490,boundary,predicted shorter than annotated,enzyme deficiency,Hex A enzyme deficiency,False,GloVe
+494,false alarm,its text is never a mention in the training file,Vaughan Pendred,,False,GloVe
+494,false alarm,its text is a mention elsewhere in the training file,PDS,,True,GloVe
+504,missed,its text is never a mention in the training file,,XLDCM,True,GloVe
+504,missed,its text is never a mention in the training file,,myocardial involvement,False,GloVe
+505,false alarm,its text is a mention elsewhere in the training file,DMD,,True,GloVe
+505,false alarm,its text is a mention elsewhere in the training file,DMD,,True,GloVe
+505,missed,its text is never a mention in the training file,,XLDCM,True,GloVe
+505,missed,its text is never a mention in the training file,,XLDCM,True,GloVe
+506,false alarm,its text is a mention elsewhere in the training file,DMD,,True,GloVe
+506,missed,its text is never a mention in the training file,,XLDCM,True,GloVe
+508,false alarm,its text is a mention elsewhere in the training file,DMD,,True,GloVe
+508,missed,its text is never a mention in the training file,,XLDCM,True,GloVe
+509,false alarm,its text is never a mention in the training file,red hair pigmentation,,False,GloVe
+511,false alarm,its text is never a mention in the training file,POMC defect,,False,GloVe
+519,boundary,predicted shorter than annotated,hyperphenylalaninemia,mild hyperphenylalaninemia,False,GloVe
+529,false alarm,its text is a mention elsewhere in the training file,DM,,True,GloVe
+546,boundary,predicted shorter than annotated,Maternal uniparental disomy,Maternal uniparental disomy ( UPD ) for chromosome 15,False,GloVe
+546,boundary,predicted shorter than annotated,UPD,Maternal uniparental disomy ( UPD ) for chromosome 15,True,GloVe
+555,false alarm,its text is never a mention in the training file,haploinsufficiency of distal 3 p,,False,GloVe
+557,boundary,predicted shorter than annotated,UPD,maternal UPD 15,True,GloVe
+559,boundary,predicted shorter than annotated,SJS,SJS type 2,True,GloVe
+560,missed,its text is never a mention in the training file,,early death,False,GloVe
+561,boundary,predicted shorter than annotated,SJS,SJS type 2,True,GloVe
+564,boundary,predicted shorter than annotated,SJS,SJS type 2,True,GloVe
+565,boundary,predicted shorter than annotated,SJS,SJS type 2,True,GloVe
+566,boundary,predicted longer than annotated,severe von Willebrand disease,von Willebrand disease,False,GloVe
+566,false alarm,its text is never a mention in the training file,defects in hemostasis,,False,GloVe
+567,boundary,predicted longer than annotated,severe von Willebrand disease,von Willebrand disease,False,GloVe
+571,false alarm,its text is never a mention in the training file,hemostasis,,False,GloVe
+573,boundary,predicted longer than annotated,Defective thrombosis,thrombosis,False,GloVe
+579,boundary,predicted shorter than annotated,ovarian cancer,hereditary forms of ovarian cancer,False,GloVe
+595,boundary,shifted,bilateral cerebellar hemispheres and brain stem,abnormalities in the bilateral cerebellar hemispheres,False,GloVe
+596,boundary,predicted shorter than annotated,demyelination of the cerebral,demyelination of the cerebral white matter,False,GloVe
+599,missed,its text is never a mention in the training file,,insidious lesion,False,GloVe
+601,boundary,predicted shorter than annotated,C9 deficiency,complement C9 deficiency,False,GloVe
+610,missed,its text is never a mention in the training file,,deficient in BRCA1,False,GloVe
+616,false alarm,its text is never a mention in the training file,genetic haploinsufficiency,,False,GloVe
+618,false alarm,its text is never a mention in the training file,haploinsufficiency,,False,GloVe
+623,boundary,predicted shorter than annotated,dehydrogenase deficiency,very - long - chain acyl - coenzyme A dehydrogenase deficiency,False,GloVe
+624,false alarm,its text is never a mention in the training file,disorder of fatty acid beta oxidation,,False,GloVe
+629,false alarm,its text is never a mention in the training file,ventricular hypertrophy,,False,GloVe
+632,boundary,predicted shorter than annotated,diabetes mellitus,insulin - dependent diabetes mellitus,False,GloVe
+632,false alarm,its text is never a mention in the training file,IDDM4,,True,GloVe
+639,boundary,predicted longer than annotated,Classical familial adenomatous polyposis,familial adenomatous polyposis,False,GloVe
+639,boundary,predicted shorter than annotated,colorectal adenomas,colorectal adenomas and carcinoma,False,GloVe
+639,boundary,predicted shorter than annotated,carcinoma,colorectal adenomas and carcinoma,False,GloVe
+641,boundary,predicted shorter than annotated,adenomatous polyposis coli,Attenuated adenomatous polyposis coli,False,GloVe
+643,missed,its text is a mention in the training file,,APC,True,GloVe
+644,boundary,predicted shorter than annotated,colorectal adenomas,colorectal adenomas and / or carcinoma,False,GloVe
+644,boundary,predicted shorter than annotated,carcinoma,colorectal adenomas and / or carcinoma,False,GloVe
+646,boundary,predicted shorter than annotated,metaplastic polyps,metaplastic polyps of the colorectum,False,GloVe
+647,boundary,predicted shorter than annotated,colorectal adenomas,colorectal adenomas and carcinoma,False,GloVe
+647,boundary,predicted shorter than annotated,carcinoma,colorectal adenomas and carcinoma,False,GloVe
+655,missed,its text is a mention in the training file,,PDS,True,GloVe
+657,boundary,predicted longer than annotated,intestinal polyps,polyps,False,GloVe
+658,false alarm,its text is a mention elsewhere in the training file,tumour,,False,GloVe
+658,missed,its text is a mention in the training file,,APC,True,GloVe
+659,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+661,missed,its text is never a mention in the training file,,CRC,True,GloVe
+676,false alarm,its text is never a mention in the training file,Draghia,,False,GloVe
+684,missed,its text is a mention in the training file,,renal cell carcinoma,False,GloVe
+709,missed,its text is never a mention in the training file,,deficiency in the sterol 27 - hydroxylase activity,False,GloVe
+746,missed,its text is never a mention in the training file,,cognitive impairment,False,GloVe
+747,missed,its text is never a mention in the training file,,cognitive impairment,False,GloVe
+751,missed,its text is never a mention in the training file,,cognitive impairment,False,GloVe
+753,missed,its text is never a mention in the training file,,cognitive impairment,False,GloVe
+756,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+767,boundary,predicted shorter than annotated,factor H deficiency,Human complement factor H deficiency,False,GloVe
+768,false alarm,its text is never a mention in the training file,FH,,True,GloVe
+768,boundary,predicted shorter than annotated,renal disease,acute renal disease,False,GloVe
+769,boundary,predicted longer than annotated,idiopathic hemolytic uremic syndrome,hemolytic uremic syndrome,False,GloVe
+771,false alarm,its text is never a mention in the training file,FH,,True,GloVe
+772,false alarm,its text is never a mention in the training file,FH,,True,GloVe
+774,false alarm,its text is never a mention in the training file,FH,,True,GloVe
+774,false alarm,its text is never a mention in the training file,FH,,True,GloVe
+774,boundary,predicted longer than annotated,idiopathic HUS,HUS,False,GloVe
+798,missed,its text is never a mention in the training file,,depression,False,GloVe
+803,missed,its text is never a mention in the training file,,affective disorders,False,GloVe
+816,missed,its text is never a mention in the training file,,early death,False,GloVe
+818,missed,its text is never a mention in the training file,,iron overload,False,GloVe
+822,false alarm,its text is never a mention in the training file,chronic disease,,False,GloVe
+826,boundary,predicted longer than annotated,familial colorectal cancer,colorectal cancer,False,GloVe
+833,boundary,predicted longer than annotated,familial cancer,cancer,False,GloVe
+834,boundary,predicted longer than annotated,noncolonic neoplasia,neoplasia,False,GloVe
+835,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+835,boundary,predicted shorter than annotated,colorectal,"colorectal , or other , cancers",False,GloVe
+835,boundary,predicted shorter than annotated,cancers,"colorectal , or other , cancers",False,GloVe
+837,boundary,predicted longer than annotated,acute hepatic porphyria,hepatic porphyria,False,GloVe
+837,missed,its text is never a mention in the training file,,deficient activity of coproporphyrinogen III oxidase,False,GloVe
+838,missed,its text is a mention in the training file,,infectious diseases,False,GloVe
+839,false alarm,its text is never a mention in the training file,Skin photosensitivity,,False,GloVe
+846,boundary,predicted longer than annotated,CPO gene defects,gene defects,False,GloVe
+848,false alarm,its text is a mention elsewhere in the training file,GS,,True,GloVe
+849,false alarm,its text is a mention elsewhere in the training file,GS,,True,GloVe
+855,false alarm,its text is a mention elsewhere in the training file,GS,,True,GloVe
+856,false alarm,its text is a mention elsewhere in the training file,GS,,True,GloVe
+857,false alarm,its text is a mention elsewhere in the training file,GS,,True,GloVe
+858,false alarm,its text is never a mention in the training file,MLH1 deficiency,,False,GloVe
+861,missed,its text is never a mention in the training file,,NF1,True,GloVe
+865,boundary,predicted longer than annotated,dominant malformation of the eye,malformation of the eye,False,GloVe
+869,missed,its text is never a mention in the training file,,ectopia pupillae,False,GloVe
+869,missed,its text is never a mention in the training file,,displaced pupils,False,GloVe
+869,missed,its text is never a mention in the training file,,searching gaze,False,GloVe
+872,boundary,predicted longer than annotated,"histocompatibility complex , properdin factor B , and deficiency of the second component of complement",deficiency of the second component of complement,False,GloVe
+873,false alarm,its text is never a mention in the training file,tissue disorders,,False,GloVe
+886,boundary,predicted longer than annotated,"Factor B allotype , C2 deficiency",C2 deficiency,False,GloVe
+900,boundary,predicted longer than annotated,Abnormal hepatic copper accumulation,hepatic copper accumulation,False,GloVe
+901,missed,its text is never a mention in the training file,,hepatic copper accumulation,False,GloVe
+903,boundary,predicted longer than annotated,rarer human copper overload disease,copper overload,False,GloVe
+903,boundary,predicted shorter than annotated,cirrhosis,non - Indian childhood cirrhosis,False,GloVe
+904,boundary,predicted longer than annotated,autosomal recessive copper toxicosis,copper toxicosis,False,GloVe
+904,missed,its text is never a mention in the training file,,CT,True,GloVe
+905,missed,its text is never a mention in the training file,,CT,True,GloVe
+906,missed,its text is never a mention in the training file,,CT,True,GloVe
+907,missed,its text is never a mention in the training file,,CT,True,GloVe
+908,missed,its text is never a mention in the training file,,CT,True,GloVe
+913,false alarm,its text is never a mention in the training file,AIMS,,True,GloVe
+921,boundary,predicted shorter than annotated,colorectal polyposis,Inherited colorectal polyposis,False,GloVe
+921,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+922,boundary,predicted shorter than annotated,adenomatous polyposis syndrome,familial adenomatous polyposis syndrome,False,GloVe
+924,boundary,predicted shorter than annotated,colorectal cancer,"colorectal cancer ,",False,GloVe
+924,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+925,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+926,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+929,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+930,false alarm,its text is a mention elsewhere in the training file,APC,,True,GloVe
+938,boundary,predicted longer than annotated,"benign breast , invasive lobular cancers",invasive lobular cancers,False,GloVe
+0,boundary,predicted shorter than annotated,T - cell leukaemia,sporadic T - cell leukaemia,False,BioBERT
+3,boundary,predicted shorter than annotated,T - cell leukaemia,mature T - cell leukaemia,False,BioBERT
+3,missed,its text is never a mention in the training file,,clonal malignancy,False,BioBERT
+7,missed,its text is a mention in the training file,,A - T,True,BioBERT
+30,false alarm,its text is a mention elsewhere in the training file,tumors,,False,BioBERT
+34,boundary,predicted longer than annotated,multifocal tumors,tumors,False,BioBERT
+39,boundary,predicted shorter than annotated,deficiency of the fifth component of complement,hereditary deficiency of the fifth component of complement,False,BioBERT
+42,false alarm,its text is never a mention in the training file,lupus,,False,BioBERT
+49,boundary,predicted longer than annotated,membranous glomerulonephritis,glomerulonephritis,False,BioBERT
+50,false alarm,its text is never a mention in the training file,neutrophilic leukocytosis,,False,BioBERT
+53,missed,its text is never a mention in the training file,,Rheumatic Diseases,False,BioBERT
+84,boundary,predicted shorter than annotated,neurohypophyseal diabetes insipidus,Autosomal dominant neurohypophyseal diabetes insipidus,False,BioBERT
+85,missed,its text is a mention in the training file,,inherited disease,False,BioBERT
+91,boundary,predicted shorter than annotated,neurodegeneration,dominantly inherited neurodegeneration,False,BioBERT
+140,boundary,predicted shorter than annotated,tumours,pineal and retinal tumours,False,BioBERT
+141,boundary,predicted shorter than annotated,pineal tumours,retinal and the pineal tumours,False,BioBERT
+146,boundary,predicted longer than annotated,deficiency of hex A activity,deficiency of hex A,False,BioBERT
+153,missed,its text is never a mention in the training file,,hex A deficiency,False,BioBERT
+159,missed,its text is a mention in the training file,,Growth retardation,False,BioBERT
+160,missed,its text is never a mention in the training file,,gastrulation defect,False,BioBERT
+161,missed,its text is never a mention in the training file,,gastrulation defect,False,BioBERT
+179,missed,its text is never a mention in the training file,,disorder of glycoprotein metabolism,False,BioBERT
+202,false alarm,its text is a mention elsewhere in the training file,VHL,,True,BioBERT
+202,missed,its text is a mention in the training file,,RCC,True,BioBERT
+205,false alarm,its text is a mention elsewhere in the training file,VHL,,True,BioBERT
+206,false alarm,its text is a mention elsewhere in the training file,VHL,,True,BioBERT
+206,false alarm,its text is a mention elsewhere in the training file,VHL,,True,BioBERT
+214,boundary,predicted shorter than annotated,atrophic benign epidermolysis,atrophic benign epidermolysis bullosa,False,BioBERT
+216,boundary,predicted shorter than annotated,atrophic benign epidermolysis,atrophic benign epidermolysis bullosa,False,BioBERT
+224,boundary,predicted shorter than annotated,atrophic benign epidermolysis,atrophic benign epidermolysis bullosa,False,BioBERT
+225,boundary,predicted shorter than annotated,atrophic benign epidermolysis,atrophic benign epidermolysis bullosa,False,BioBERT
+225,missed,its text is never a mention in the training file,,blistering,False,BioBERT
+227,boundary,predicted shorter than annotated,atrophic benign epidermolysis,atrophic benign epidermolysis bullosa,False,BioBERT
+241,missed,its text is never a mention in the training file,,hypohaptoglobinemic,False,BioBERT
+241,missed,its text is never a mention in the training file,,hypohaptoglobinemic,False,BioBERT
+245,false alarm,its text is never a mention in the training file,Hp,,False,BioBERT
+276,boundary,predicted longer than annotated,chromosome 15 paternal uniparental disomy,uniparental disomy,False,BioBERT
+286,missed,its text is never a mention in the training file,,malignancy,False,BioBERT
+287,boundary,predicted shorter than annotated,cancer,"sporadic breast , brain , prostate and kidney cancer",False,BioBERT
+288,boundary,predicted shorter than annotated,Bannayan - Zonana,Bannayan - Zonana ( BZS ) or Ruvalcaba - Riley - Smith syndrome,False,BioBERT
+288,boundary,predicted shorter than annotated,Ruvalcaba - Riley - Smith syndrome,Bannayan - Zonana ( BZS ) or Ruvalcaba - Riley - Smith syndrome,False,BioBERT
+289,missed,its text is never a mention in the training file,,BZS,True,BioBERT
+294,missed,its text is never a mention in the training file,,BZS,True,BioBERT
+296,missed,its text is never a mention in the training file,,BZS,True,BioBERT
+297,missed,its text is never a mention in the training file,,BZS,True,BioBERT
+305,missed,its text is never a mention in the training file,,C6D,True,BioBERT
+306,missed,its text is never a mention in the training file,,neisserial infection,False,BioBERT
+325,boundary,predicted shorter than annotated,breast cancer,male and female breast cancer,False,BioBERT
+326,boundary,predicted longer than annotated,female breast cancer,breast cancer,False,BioBERT
+335,missed,its text is never a mention in the training file,,Eye movement abnormalities,False,BioBERT
+336,boundary,predicted shorter than annotated,spinocerebellar ataxias 1,spinocerebellar ataxias 1 and 2,False,BioBERT
+336,missed,its text is never a mention in the training file,,cerebellar ataxias type I,False,BioBERT
+336,missed,its text is never a mention in the training file,,SCA1,True,BioBERT
+336,missed,its text is never a mention in the training file,,SCA2,True,BioBERT
+337,missed,its text is never a mention in the training file,,SCA1,True,BioBERT
+339,missed,its text is never a mention in the training file,,SCA2,True,BioBERT
+342,false alarm,its text is never a mention in the training file,saccade hypometria,,False,BioBERT
+343,missed,its text is never a mention in the training file,,gaze - evoked nystagmus,False,BioBERT
+343,missed,its text is never a mention in the training file,,SCA1,True,BioBERT
+343,missed,its text is never a mention in the training file,,SCA2,True,BioBERT
+343,missed,its text is never a mention in the training file,,SCA2,True,BioBERT
+349,false alarm,its text is never a mention in the training file,cardiac rhythm disturbance,,False,BioBERT
+369,boundary,predicted shorter than annotated,DMS,isolated DMS,True,BioBERT
+389,missed,its text is never a mention in the training file,,iron - overload disease,False,BioBERT
+409,missed,its text is never a mention in the training file,,autosomal dominant disease,False,BioBERT
+416,missed,its text is never a mention in the training file,,autosomal dominant condition,False,BioBERT
+421,missed,its text is never a mention in the training file,,low frontal hairline,False,BioBERT
+423,boundary,predicted shorter than annotated,Saethre - Chotzen,"Saethre - Chotzen , Crouzon , and Pfeiffer syndromes",False,BioBERT
+423,boundary,predicted shorter than annotated,Pfeiffer syndromes,"Saethre - Chotzen , Crouzon , and Pfeiffer syndromes",False,BioBERT
+425,boundary,predicted longer than annotated,paternal uniparental disomy,uniparental disomy,False,BioBERT
+425,false alarm,its text is never a mention in the training file,imprinting defects,,False,BioBERT
+434,boundary,predicted shorter than annotated,inherited disorder,inherited disorder of iron metabolism,False,BioBERT
+434,missed,its text is never a mention in the training file,,iron overload,False,BioBERT
+434,missed,its text is never a mention in the training file,,premature death,False,BioBERT
+452,boundary,predicted longer than annotated,right - sided colorectal adenomas,colorectal adenomas,False,BioBERT
+452,missed,its text is never a mention in the training file,,rectal polyp,False,BioBERT
+460,missed,its text is never a mention in the training file,,male pseudohermaphroditism,False,BioBERT
+472,missed,its text is never a mention in the training file,,recessive disease,False,BioBERT
+483,boundary,predicted shorter than annotated,G ( M2 ) gangliosidosis,"infantile form of G ( M2 ) gangliosidosis , Type 1",False,BioBERT
+485,missed,its text is never a mention in the training file,,G ( M2 ) gangliosidosis,False,BioBERT
+494,false alarm,its text is a mention elsewhere in the training file,PDS,,True,BioBERT
+496,missed,its text is never a mention in the training file,,Pendred,False,BioBERT
+500,missed,its text is never a mention in the training file,,Pendred,False,BioBERT
+504,missed,its text is never a mention in the training file,,dystrophinopathy,False,BioBERT
+504,missed,its text is never a mention in the training file,,myocardial involvement,False,BioBERT
+505,false alarm,its text is a mention elsewhere in the training file,DMD,,True,BioBERT
+505,false alarm,its text is a mention elsewhere in the training file,DMD,,True,BioBERT
+506,false alarm,its text is a mention elsewhere in the training file,DMD,,True,BioBERT
+508,false alarm,its text is a mention elsewhere in the training file,DMD,,True,BioBERT
+509,false alarm,its text is never a mention in the training file,red hair pigmentation,,False,BioBERT
+511,false alarm,its text is never a mention in the training file,POMC defect,,False,BioBERT
+517,false alarm,its text is never a mention in the training file,red hair pigmentation,,False,BioBERT
+519,boundary,predicted shorter than annotated,hyperphenylalaninemia,mild hyperphenylalaninemia,False,BioBERT
+529,false alarm,its text is a mention elsewhere in the training file,DM,,True,BioBERT
+546,boundary,predicted shorter than annotated,Maternal uniparental disomy,Maternal uniparental disomy ( UPD ) for chromosome 15,False,BioBERT
+546,boundary,predicted shorter than annotated,UPD,Maternal uniparental disomy ( UPD ) for chromosome 15,True,BioBERT
+557,boundary,predicted shorter than annotated,UPD 15,maternal UPD 15,True,BioBERT
+560,missed,its text is never a mention in the training file,,early death,False,BioBERT
+569,missed,its text is never a mention in the training file,,vWf - deficient,False,BioBERT
+573,missed,its text is never a mention in the training file,,vascular injury,False,BioBERT
+579,boundary,predicted shorter than annotated,ovarian cancer,hereditary forms of ovarian cancer,False,BioBERT
+595,missed,its text is never a mention in the training file,,abnormalities in the bilateral cerebellar hemispheres,False,BioBERT
+596,boundary,predicted shorter than annotated,demyelination,demyelination of the cerebral white matter,False,BioBERT
+599,missed,its text is never a mention in the training file,,insidious lesion,False,BioBERT
+610,missed,its text is never a mention in the training file,,deficient in BRCA1,False,BioBERT
+616,false alarm,its text is never a mention in the training file,genetic haploinsufficiency,,False,BioBERT
+629,false alarm,its text is never a mention in the training file,ventricular hypertrophy,,False,BioBERT
+632,boundary,predicted shorter than annotated,diabetes mellitus,insulin - dependent diabetes mellitus,False,BioBERT
+633,missed,its text is a mention in the training file,,diabetes,False,BioBERT
+639,boundary,predicted longer than annotated,Classical familial adenomatous polyposis,familial adenomatous polyposis,False,BioBERT
+639,boundary,predicted shorter than annotated,colorectal adenomas,colorectal adenomas and carcinoma,False,BioBERT
+639,boundary,predicted shorter than annotated,carcinoma,colorectal adenomas and carcinoma,False,BioBERT
+639,missed,its text is never a mention in the training file,,autosomal dominant disease,False,BioBERT
+642,boundary,predicted longer than annotated,multiple adenomas,adenomas,False,BioBERT
+643,boundary,predicted longer than annotated,multiple adenomas,adenomas,False,BioBERT
+643,missed,its text is a mention in the training file,,APC,True,BioBERT
+644,boundary,predicted shorter than annotated,colorectal adenomas,colorectal adenomas and / or carcinoma,False,BioBERT
+644,boundary,predicted shorter than annotated,carcinoma,colorectal adenomas and / or carcinoma,False,BioBERT
+646,missed,its text is never a mention in the training file,,metaplastic polyps of the colorectum,False,BioBERT
+647,boundary,predicted shorter than annotated,colorectal adenomas,colorectal adenomas and carcinoma,False,BioBERT
+647,boundary,predicted shorter than annotated,carcinoma,colorectal adenomas and carcinoma,False,BioBERT
+657,boundary,predicted longer than annotated,intestinal polyps,polyps,False,BioBERT
+658,false alarm,its text is a mention elsewhere in the training file,tumour,,False,BioBERT
+658,missed,its text is a mention in the training file,,APC,True,BioBERT
+659,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+663,boundary,predicted shorter than annotated,breast and other cancers,"colorectal , breast and other cancers",False,BioBERT
+691,boundary,predicted shorter than annotated,diabetes mellitus,insulin - dependent diabetes mellitus,False,BioBERT
+709,missed,its text is never a mention in the training file,,deficiency in the sterol 27 - hydroxylase activity,False,BioBERT
+713,boundary,predicted longer than annotated,classical A - T,A - T,False,BioBERT
+725,boundary,predicted shorter than annotated,Alport syndrome,autosomal recessive Alport syndrome,False,BioBERT
+726,missed,its text is never a mention in the training file,,glomerular basement membrane abnormalities,False,BioBERT
+728,boundary,predicted shorter than annotated,Alport syndrome,autosomal recessive Alport syndrome,False,BioBERT
+746,missed,its text is never a mention in the training file,,cognitive impairment,False,BioBERT
+747,missed,its text is never a mention in the training file,,cognitive impairment,False,BioBERT
+751,missed,its text is never a mention in the training file,,cognitive impairment,False,BioBERT
+753,missed,its text is never a mention in the training file,,cognitive impairment,False,BioBERT
+756,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+760,missed,its text is never a mention in the training file,,autosomal dominant disease,False,BioBERT
+767,boundary,predicted shorter than annotated,complement factor H deficiency,Human complement factor H deficiency,False,BioBERT
+768,boundary,predicted shorter than annotated,renal disease,acute renal disease,False,BioBERT
+768,missed,its text is never a mention in the training file,,deficiency in the human complement regulatory protein Factor H,False,BioBERT
+769,boundary,predicted longer than annotated,idiopathic hemolytic uremic syndrome,hemolytic uremic syndrome,False,BioBERT
+772,false alarm,its text is never a mention in the training file,FH,,True,BioBERT
+774,boundary,predicted longer than annotated,idiopathic HUS,HUS,False,BioBERT
+785,boundary,predicted longer than annotated,total C6 deficiency,C6 deficiency,False,BioBERT
+803,missed,its text is never a mention in the training file,,affective disorders,False,BioBERT
+805,missed,its text is never a mention in the training file,,autosomal dominant disease,False,BioBERT
+816,missed,its text is never a mention in the training file,,early death,False,BioBERT
+818,missed,its text is never a mention in the training file,,iron overload,False,BioBERT
+822,false alarm,its text is never a mention in the training file,chronic disease,,False,BioBERT
+826,boundary,predicted longer than annotated,familial colorectal cancer,colorectal cancer,False,BioBERT
+833,boundary,predicted longer than annotated,familial cancer,cancer,False,BioBERT
+834,boundary,predicted longer than annotated,noncolonic neoplasia,neoplasia,False,BioBERT
+835,boundary,predicted shorter than annotated,cancers,"colorectal , or other , cancers",False,BioBERT
+837,missed,its text is never a mention in the training file,,deficient activity of coproporphyrinogen III oxidase,False,BioBERT
+838,missed,its text is a mention in the training file,,infectious diseases,False,BioBERT
+846,boundary,predicted longer than annotated,CPO gene defects,gene defects,False,BioBERT
+856,missed,its text is a mention in the training file,,MLD,True,BioBERT
+858,false alarm,its text is never a mention in the training file,MLH1 deficiency,,False,BioBERT
+861,missed,its text is never a mention in the training file,,NF1,True,BioBERT
+865,boundary,predicted longer than annotated,dominant malformation of the eye,malformation of the eye,False,BioBERT
+869,boundary,predicted shorter than annotated,ectopia,ectopia pupillae,False,BioBERT
+869,missed,its text is never a mention in the training file,,displaced pupils,False,BioBERT
+869,missed,its text is never a mention in the training file,,searching gaze,False,BioBERT
+871,missed,its text is never a mention in the training file,,PAX6 - related disease,False,BioBERT
+873,false alarm,its text is never a mention in the training file,connective tissue disorders,,False,BioBERT
+876,missed,its text is a mention in the training file,,C2 deficiency,False,BioBERT
+886,boundary,predicted longer than annotated,Factor B and C2 deficiency,C2 deficiency,False,BioBERT
+886,false alarm,its text is never a mention in the training file,Factor B,,False,BioBERT
+899,missed,its text is never a mention in the training file,,copper toxicosis,False,BioBERT
+900,boundary,predicted longer than annotated,Abnormal hepatic copper accumulation,hepatic copper accumulation,False,BioBERT
+901,missed,its text is never a mention in the training file,,hepatic copper accumulation,False,BioBERT
+903,missed,its text is never a mention in the training file,,copper overload,False,BioBERT
+903,missed,its text is never a mention in the training file,,non - Indian childhood cirrhosis,False,BioBERT
+904,boundary,predicted longer than annotated,autosomal recessive copper toxicosis,copper toxicosis,False,BioBERT
+905,missed,its text is never a mention in the training file,,CT,True,BioBERT
+906,missed,its text is never a mention in the training file,,CT,True,BioBERT
+907,missed,its text is never a mention in the training file,,CT,True,BioBERT
+908,missed,its text is never a mention in the training file,,CT,True,BioBERT
+914,boundary,predicted longer than annotated,FAP colorectal cancer,colorectal cancer,False,BioBERT
+915,boundary,predicted longer than annotated,FAP colorectal cancer,colorectal cancer,False,BioBERT
+920,boundary,predicted longer than annotated,FAP colorectal cancer,colorectal cancer,False,BioBERT
+921,boundary,predicted shorter than annotated,colorectal polyposis,Inherited colorectal polyposis,False,BioBERT
+921,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+922,false alarm,its text is never a mention in the training file,colorectal carcinogenesis,,False,BioBERT
+924,boundary,predicted shorter than annotated,colorectal cancer,"colorectal cancer ,",False,BioBERT
+924,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+925,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+926,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+929,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+930,false alarm,its text is a mention elsewhere in the training file,APC,,True,BioBERT
+932,boundary,predicted shorter than annotated,breast carcinomas,non - inherited breast carcinomas,False,BioBERT
+938,boundary,predicted shorter than annotated,ductal carcinomas,low - grade ductal carcinomas,False,BioBERT

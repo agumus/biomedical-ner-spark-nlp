@@ -1,0 +1,30 @@
+{
+  "model": "medgemma2:26b",
+  "model_digest": "f55225c912aaa5da4ef4a18173685b73080c7157e3033614f6d2b7ae3a847e4d",
+  "ollama_version": "0.40.17",
+  "split": "test",
+  "sentences": 940,
+  "sample": 0,
+  "shots": 10,
+  "example_sentences_of_training_file": [
+    395,
+    593,
+    771,
+    1235,
+    2652,
+    2995,
+    3234,
+    4389,
+    4774,
+    5332
+  ],
+  "think": "off",
+  "options": {
+    "temperature": 0,
+    "seed": 7,
+    "num_predict": 4096
+  },
+  "system_prompt": "You mark disease mentions in sentences from biomedical research abstracts.\n\nA disease mention is a stretch of the sentence that names one of these:\n- a specific disease, for example \"diastrophic dysplasia\";\n- a class of diseases, for example \"autosomal recessive disease\";\n- several diseases named together, for example \"colorectal, endometrial and ovarian cancers\";\n- a disease name used as a modifier of another word, for example \"C7-deficient\" in \"C7-deficient cases\".\nAn abbreviation of a disease is a mention too. Mark a mention every time it appears.\n\nReturn the mentions exactly as they are written in the sentence, in the order in which they appear.\nIf the sentence names no disease, return an empty list.",
+  "started": "2026-12-06 15:05:14",
+  "finished": "2026-12-06 15:08:56"
+}

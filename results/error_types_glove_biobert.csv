@@ -1,0 +1,9 @@
+kind,detail,GloVe,BioBERT,change
+boundary,joins two annotated mentions,3,0,-3
+boundary,predicted longer than annotated,31,26,-5
+boundary,predicted shorter than annotated,66,47,-19
+boundary,shifted,2,0,-2
+false alarm,its text is a mention elsewhere in the training file,23,20,-3
+false alarm,its text is never a mention in the training file,35,17,-18
+missed,its text is a mention in the training file,11,10,-1
+missed,its text is never a mention in the training file,69,73,4

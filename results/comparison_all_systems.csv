@@ -1,0 +1,8 @@
+system,examples,thinking,precision,recall,F1,F1 low,F1 high,token F1,overlap F1,boundary,false alarm,missed,not in sentence,unreadable,seconds a sentence
+Spark NLP tagger (GloVe),"5,432 (trained)",,0.831,0.818,0.824,0.8,0.849,0.89,0.928,102,58,80,0,0,
+Spark NLP tagger (BioBERT vectors),"5,432 (trained)",,0.88,0.844,0.862,0.843,0.882,0.903,0.936,73,37,83,0,0,
+BioBERT fine-tuned (seed 7),"5,432 (trained)",,0.871,0.872,0.871,0.853,0.89,0.918,0.935,66,58,67,0,0,
+MedGemma 2 (4-bit),0,off,0.715,0.727,0.721,0.693,0.748,0.818,0.85,128,145,140,5,0,0.21
+MedGemma 2 (4-bit),0,on,0.79,0.775,0.782,0.755,0.809,0.849,0.883,99,98,123,1,18,6.26
+MedGemma 2 (4-bit),10,off,0.784,0.745,0.764,0.739,0.789,0.848,0.864,99,94,157,4,0,0.24
+MedGemma 2 (4-bit),10,on,0.792,0.746,0.768,0.741,0.794,0.854,0.874,104,83,151,1,4,2.72

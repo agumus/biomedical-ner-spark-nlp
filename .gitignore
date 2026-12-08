@@ -1,0 +1,23 @@
+# Downloaded data, saved models and caches: rebuilt by the notebooks, never committed
+data/*
+# The exception: the MedGemma 2 answers and their record files. They are results, hours of runs
+# stand behind them, and each record says which Ollama version and which model made the answers.
+!data/medgemma/
+models/
+cache/
+ner_logs/
+logs/
+*.parquet/
+*.parquet
+
+# Spark and Jupyter leftovers
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store
+.env

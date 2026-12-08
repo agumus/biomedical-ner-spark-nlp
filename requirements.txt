@@ -1,0 +1,7 @@
+pyspark==3.5.1
+spark-nlp==7.0.1
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+seqeval==1.2.2
+ipykernel

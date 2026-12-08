@@ -1,0 +1,8 @@
+# Only what the image needs is sent to the Docker engine: the script, the sample text and the saved pipeline.
+*
+!run_ner.py
+!docker_entrypoint.sh
+!examples
+!models
+models/*
+!models/pipeline_glove_100d

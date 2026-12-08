@@ -1,0 +1,15 @@
+{
+  "glove_100d": {
+    "entity_precision": 0.83991462113127,
+    "entity_recall": 0.8197916666666667,
+    "entity_f1": 0.8297311544544017,
+    "entity_f1_low": 0.8039433488403591,
+    "entity_f1_high": 0.8546595467968072,
+    "token_precision": 0.9050474762618691,
+    "token_recall": 0.8847093307278945,
+    "token_f1": 0.8947628458498024,
+    "mentions_annotated": 960,
+    "mentions_predicted": 937,
+    "mentions_correct": 787
+  }
+}
